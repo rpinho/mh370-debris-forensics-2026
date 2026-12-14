@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this, please cite it as below."
+title: "MH370 debris forensics: search effort, absence and drift class (2026)"
+abstract: >-
+  Three pre-registered, blind tests of what the MH370 debris finds (2015-2017, western Indian Ocean) can say about
+  the start latitude on the 7th arc, using NOAA Global Drifter Program Markov chains: search effort over time
+  (lead 39), the absence of finds on other coasts (lead 41), and drifting fish-aggregating devices as a debris
+  analogue (lead 38). The finds cannot pin the latitude with these drift models: depending on drift class, windage,
+  beach residence and statistic they favour about 21 to 37 S, and two frozen latitude controls fail. Treating find
+  dates as arrival dates biases the fit south; letting debris wait on the beach moves it north by +2 to +9 degrees
+  depending on an assumed residence time, and a time-varying search-effort series adds more only when built from
+  covariates dated by the finds themselves. The absence of finds elsewhere excludes no 2-degree bin between 20 and
+  40 S. No public dFAD tracks were found. Unrefereed by humans; checked by two blind AI referee rounds; not a search
+  recommendation. The analysis was carried out by AI agents (Claude) under pre-registered freeze and controls-first
+  rules (METHODS_RULES.md).
+authors:
+  - family-names: Pinho
+    given-names: Ricardo
+    orcid: "https://orcid.org/0009-0006-2744-2599"
+license: [MIT, CC-BY-4.0]
+date-released: 2026-12-14
+keywords: [MH370, marine debris, drift, Global Drifter Program, Markov chain, search effort, pre-registration]

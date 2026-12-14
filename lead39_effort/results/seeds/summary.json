@@ -1,0 +1,193 @@
+{
+ "n_seeds": 100,
+ "definition": "Seed spread (2026-12-14, amendment A4 rerun). The chain is deterministic, so a \"seed\" is a drifter-level bootstrap:\nseed s resamples GDP drifters with replacement (by drifter id, numpy default_rng(39000 + s)), every 5-day pair of a\ndrifter drawn k times counts k times, the transition matrices are rebuilt, and N, C, B are refit for\n  primary  = undrogued seasonal matrices (frozen primary),\n  wind1pct = undrogued + 1% extra windage (repaired ASCAT wind, A4).\nPer seed: best latitude of N/C/B, shift D = B - N (joint and time-only), southern edge of B's LR95 set (the profile is\nbelow max - 1.92 south of it), B-vs-C log-likelihood gain, and control (ii) (held-out GDP drifters, frozen form and the\nA2 truncated form) with leave-one-drifter-out matrices built from the same resample.\nUsage: python src/seeds.py [NSEED=100] [control2: 1|0]\n",
+ "south_claim_lat": -32.5,
+ "primary": {
+  "N": {
+   "single_run": -36.5,
+   "median": -37.5,
+   "min": -39.5,
+   "max": -34.5,
+   "q05": -38.5,
+   "q95": -35.5
+  },
+  "C": {
+   "single_run": -29.5,
+   "median": -29.5,
+   "min": -32.5,
+   "max": -27.5,
+   "q05": -31.5,
+   "q95": -27.5
+  },
+  "B": {
+   "single_run": -20.5,
+   "median": -21.5,
+   "min": -28.5,
+   "max": -20.5,
+   "q05": -27.5,
+   "q95": -20.5
+  },
+  "D_BN": {
+   "single_run": 16.0,
+   "median": 15.0,
+   "min": 8.0,
+   "max": 18.0,
+   "q05": 10.0,
+   "q95": 18.0
+  },
+  "D_BN_time_only": {
+   "single_run": 10.0,
+   "median": 10.0,
+   "min": 4.0,
+   "max": 18.0,
+   "q05": 7.0,
+   "q95": 17.0
+  },
+  "B_south_edge": {
+   "single_run": -30.5,
+   "median": -30.5,
+   "min": -33.5,
+   "max": -25.5,
+   "q05": -32.5,
+   "q95": -27.5
+  },
+  "dll_B_minus_C": {
+   "single_run": 7.970796352494773,
+   "median": 8.24148486002018,
+   "min": 7.1130764539492475,
+   "max": 9.766420669339794,
+   "q05": 7.408209803962125,
+   "q95": 9.199499791619216
+  },
+  "frac_D_BN_positive": 1.0,
+  "frac_D_BN_ge2": 1.0,
+  "frac_D_BN_time_only_positive": 1.0,
+  "frac_south_claim_holds": 0.87,
+  "frac_dll_BC_ge3": 1.0,
+  "frac_B_at_north_edge": 0.42,
+  "frac_N_at_south_edge": 0.04,
+  "frac_B_lr95_noncontiguous": 0.04
+ },
+ "wind1pct": {
+  "N": {
+   "single_run": -39.5,
+   "median": -39.5,
+   "min": -39.5,
+   "max": -39.5,
+   "q05": -39.5,
+   "q95": -39.5
+  },
+  "C": {
+   "single_run": -39.5,
+   "median": -39.5,
+   "min": -39.5,
+   "max": -36.5,
+   "q05": -39.5,
+   "q95": -37.5
+  },
+  "B": {
+   "single_run": -37.5,
+   "median": -37.5,
+   "min": -39.5,
+   "max": -34.5,
+   "q05": -39.5,
+   "q95": -35.5
+  },
+  "D_BN": {
+   "single_run": 2.0,
+   "median": 2.0,
+   "min": 0.0,
+   "max": 5.0,
+   "q05": 0.0,
+   "q95": 4.0
+  },
+  "D_BN_time_only": {
+   "single_run": 0.0,
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "q05": 0.0,
+   "q95": 0.0
+  },
+  "B_south_edge": {
+   "single_run": -39.5,
+   "median": -39.5,
+   "min": -39.5,
+   "max": -39.5,
+   "q05": -39.5,
+   "q95": -39.5
+  },
+  "dll_B_minus_C": {
+   "single_run": 8.129418928757104,
+   "median": 8.379897459428818,
+   "min": 7.754719601716971,
+   "max": 9.367473071753466,
+   "q05": 7.837642042405312,
+   "q95": 9.053179734966966
+  },
+  "frac_D_BN_positive": 0.65,
+  "frac_D_BN_ge2": 0.57,
+  "frac_D_BN_time_only_positive": 0.0,
+  "frac_south_claim_holds": 0.0,
+  "frac_dll_BC_ge3": 1.0,
+  "frac_B_at_north_edge": 0.0,
+  "frac_N_at_south_edge": 1.0,
+  "frac_B_lr95_noncontiguous": 0.0
+ },
+ "control2": {
+  "ll_joint": {
+   "mean_pct_rank": {
+    "single_run": 0.46954464813719693,
+    "median": 0.46570076877587224,
+    "min": 0.4435245416913069,
+    "max": 0.498521584861029,
+    "q05": 0.45230632761679473,
+    "q95": 0.4837670017740982
+   },
+   "perm_p": {
+    "single_run": 0.004,
+    "median": 0.004,
+    "min": 0.002,
+    "max": 0.024,
+    "q05": 0.003,
+    "q95": 0.01
+   },
+   "median_abs_err_deg": {
+    "single_run": 5.0,
+    "median": 5.0,
+    "min": 4.0,
+    "max": 6.0,
+    "q05": 5.0,
+    "q95": 6.0
+   },
+   "frac_pass_frozen_rule": 0.0
+  },
+  "ll_joint_trunc": {
+   "mean_pct_rank": {
+    "single_run": 0.2454169130691898,
+    "median": 0.25369603784742756,
+    "min": 0.23418095801301,
+    "max": 0.2684801892371378,
+    "q05": 0.24124778237729153,
+    "q95": 0.2632465996451803
+   },
+   "perm_p": {
+    "single_run": 0.0,
+    "median": 0.0,
+    "min": 0.0,
+    "max": 0.0,
+    "q05": 0.0,
+    "q95": 0.0
+   },
+   "median_abs_err_deg": {
+    "single_run": 3.0,
+    "median": 2.0,
+    "min": 2.0,
+    "max": 3.0,
+    "q05": 2.0,
+    "q95": 3.0
+   },
+   "frac_pass_frozen_rule": 1.0
+  }
+ }
+}

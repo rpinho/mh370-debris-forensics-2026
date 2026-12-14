@@ -1,0 +1,14 @@
+# STATUS lead39
+2026-12-13T17:32:24Z FREEZE written and hashed (shared/ empty at freeze time)
+2026-12-13T17:38:39Z PRIOR_ART, arc, grid, transitions, chain, effort, likelihood written; prelim planted control (awareness-only effort, n=30) B median|err| 1 deg cov 0.96; N biased 5.5 deg south
+2026-12-13T17:39:26Z control2 (GDP held-out, frozen form): mean pct rank 0.470 -> FAIL vs <0.4 (perm p 0.004); added truncated variant (A2), rerunning
+2026-12-13T17:42:47Z control2 truncated (A2): mean pct rank 0.245 perm p<0.001 median|err| 3 deg (frozen form FAIL 0.470); pooled bands: 3/5 within ~2 deg, 20-24S band misplaced to 29.5S
+2026-12-13T17:44:04Z prelim misspecified-effort planted: tau truth 60/365 vs fit 180 biases B by +3.1/-3.3 deg (tau-latitude degeneracy); awareness-form misspec -2.2 deg; N biased -6 deg in all
+2026-12-13T18:06:40Z shared tables appeared (13:06 local); reading covariates then finds
+2026-12-13T18:10:36Z analysis done: N 36.5S (LR 33.5-39.5), B 20.5S edge (LR 20.5-30.5, boot 20.5-28.5), D=+12 (90% 9-18); control(i) PASS, (ii) frozen FAIL / A2 PASS, effort term dll 8.0 PASS, shift control PASS; REPORT.md write blocked by harness (subagent rule), content returned to parent
+2026-12-13T18:12:08Z fresh-clone rerun via run_all.sh (no cache): main.log, posthoc.log, control2 json identical
+2026-12-14T12:02:30Z A4: ASCAT_NC -> shared/ascat_wind_2014_2016_filled.nc; wind coverage test added (raw file fails: 2014-04 0.91, 2014-05 0.0 of ocean cells; filled min 0.976); seeds.py (drifter bootstrap) written; rerunning run_all.sh in place
+2026-12-14T12:27:25Z A4 rerun done in place (run_all 24 min): primary unchanged; windage 1% B 39.5S->37.5S; 100 drifter-bootstrap seeds: D>0 100/100 (+8..+18), south-of-32S claim 87/100 (edge 25.5-33.5S), dBC>=3 100/100; 1% wind: claim 0/100, N pinned 39.5S; control(ii) frozen FAIL 100/100, A2 PASS 100/100. REPORT/NOTES/AMENDMENTS updated; fresh-copy rerun started
+2026-12-14T12:48:14Z fresh-copy rerun (no cache/results, run_all.sh incl. 100 seeds + fig_seeds): all 113 result files byte-identical (seeds.log identical except per-seed wall times), seed figure identical; tests 8/8 PASS
+2026-12-14T13:53:54Z A5 (referee R1): covariate classification + ablation (full B-C +7.97/D+16; find-independent covariates B-C -4.84/D+7; awareness at 2016-02-01 +7.96/D+15), decomposition D=+7 residence +9 effort (seeds: +8/+7), null world (D obs +16 vs null medians +5..+9, P<=0.014; circular B-C q95 +4.7, P=0.002), drifter world (chain bias adds ~+1.4 to D), D04 onshore D unchanged, B-C 6.86; bootstrap warning = numpy 2.0 Accelerate artefact, einsum fix; tests 10/10; fresh-copy rerun started
+2026-12-14T14:17:02Z A5 fresh-copy rerun (no cache/results, full run_all.sh incl. 100 seeds + A5 steps): 120/120 result files byte-identical to the lane (seeds.log identical except per-seed wall times); tests 10/10; FREEZE.md sha256 OK

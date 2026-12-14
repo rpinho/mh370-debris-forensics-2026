@@ -1,0 +1,24 @@
+ll_joint
+   {'band': '20-24S', 'n': 14, 'true_mean_lat': -21.5, 'est_lat': -25.5, 'lr95': [-22.5, -26.5], 'est_in_band': False}
+   {'band': '24-28S', 'n': 14, 'true_mean_lat': -25.714285714285715, 'est_lat': -21.5, 'lr95': [-21.5, -23.5], 'est_in_band': False}
+   {'band': '28-32S', 'n': 16, 'true_mean_lat': -30.0625, 'est_lat': -25.5, 'lr95': [-24.5, -26.5], 'est_in_band': False}
+   {'band': '32-36S', 'n': 8, 'true_mean_lat': -33.5, 'est_lat': -27.5, 'lr95': [-23.5, -32.5], 'est_in_band': False}
+   {'band': '36-40S', 'n': 37, 'true_mean_lat': -38.82432432432432, 'est_lat': -30.5, 'lr95': [-29.5, -32.5], 'est_in_band': False}
+ll_time
+   {'band': '20-24S', 'n': 14, 'true_mean_lat': -21.5, 'est_lat': -23.5, 'lr95': [-22.5, -26.5], 'est_in_band': True}
+   {'band': '24-28S', 'n': 14, 'true_mean_lat': -25.714285714285715, 'est_lat': -21.5, 'lr95': [-21.5, -23.5], 'est_in_band': False}
+   {'band': '28-32S', 'n': 16, 'true_mean_lat': -30.0625, 'est_lat': -25.5, 'lr95': [-22.5, -26.5], 'est_in_band': False}
+   {'band': '32-36S', 'n': 8, 'true_mean_lat': -33.5, 'est_lat': -27.5, 'lr95': [-22.5, -31.5], 'est_in_band': False}
+   {'band': '36-40S', 'n': 37, 'true_mean_lat': -38.82432432432432, 'est_lat': -30.5, 'lr95': [-28.5, -32.5], 'est_in_band': False}
+ll_joint_trunc
+   {'band': '20-24S', 'n': 14, 'true_mean_lat': -21.5, 'est_lat': -29.5, 'lr95': [-26.5, -32.5], 'est_in_band': False}
+   {'band': '24-28S', 'n': 14, 'true_mean_lat': -25.714285714285715, 'est_lat': -23.5, 'lr95': [-20.5, -25.5], 'est_in_band': False}
+   {'band': '28-32S', 'n': 16, 'true_mean_lat': -30.0625, 'est_lat': -29.5, 'lr95': [-26.5, -33.5], 'est_in_band': True}
+   {'band': '32-36S', 'n': 8, 'true_mean_lat': -33.5, 'est_lat': -37.5, 'lr95': [-33.5, -39.5], 'est_in_band': False}
+   {'band': '36-40S', 'n': 37, 'true_mean_lat': -38.82432432432432, 'est_lat': -39.5, 'lr95': [-38.5, -39.5], 'est_in_band': True}
+ll_time_trunc
+   {'band': '20-24S', 'n': 14, 'true_mean_lat': -21.5, 'est_lat': -32.5, 'lr95': [-30.5, -37.5], 'est_in_band': False}
+   {'band': '24-28S', 'n': 14, 'true_mean_lat': -25.714285714285715, 'est_lat': -23.5, 'lr95': [-20.5, -26.5], 'est_in_band': False}
+   {'band': '28-32S', 'n': 16, 'true_mean_lat': -30.0625, 'est_lat': -29.5, 'lr95': [-26.5, -33.5], 'est_in_band': True}
+   {'band': '32-36S', 'n': 8, 'true_mean_lat': -33.5, 'est_lat': -36.5, 'lr95': [-29.5, -39.5], 'est_in_band': False}
+   {'band': '36-40S', 'n': 37, 'true_mean_lat': -38.82432432432432, 'est_lat': -39.5, 'lr95': [-39.5, -39.5], 'est_in_band': True}

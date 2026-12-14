@@ -1,0 +1,213 @@
+{
+ "subsat_lat": 0.5345657867031213,
+ "subsat_lon": 64.46439886518414,
+ "range_km": 37861.89854445997,
+ "points": [
+  {
+   "lat": -20.0,
+   "lon": 104.47808677457004,
+   "gc_from_subsat_nmi_sphere": 2658.831979465469
+  },
+  {
+   "lat": -20.5,
+   "lon": 104.25182874744215,
+   "gc_from_subsat_nmi_sphere": 2658.9161198938787
+  },
+  {
+   "lat": -21.0,
+   "lon": 104.01777440385172,
+   "gc_from_subsat_nmi_sphere": 2659.001898188897
+  },
+  {
+   "lat": -21.5,
+   "lon": 103.77569992317473,
+   "gc_from_subsat_nmi_sphere": 2659.0892888697445
+  },
+  {
+   "lat": -22.0,
+   "lon": 103.52536805666313,
+   "gc_from_subsat_nmi_sphere": 2659.178265962356
+  },
+  {
+   "lat": -22.5,
+   "lon": 103.26652712502334,
+   "gc_from_subsat_nmi_sphere": 2659.2688030072736
+  },
+  {
+   "lat": -23.0,
+   "lon": 102.99890991165654,
+   "gc_from_subsat_nmi_sphere": 2659.3608730676583
+  },
+  {
+   "lat": -23.5,
+   "lon": 102.72223243803884,
+   "gc_from_subsat_nmi_sphere": 2659.45444873745
+  },
+  {
+   "lat": -24.0,
+   "lon": 102.43619260557068,
+   "gc_from_subsat_nmi_sphere": 2659.5495021497004
+  },
+  {
+   "lat": -24.5,
+   "lon": 102.14046868566763,
+   "gc_from_subsat_nmi_sphere": 2659.646004985021
+  },
+  {
+   "lat": -25.0,
+   "lon": 101.83471763681655,
+   "gc_from_subsat_nmi_sphere": 2659.743928480151
+  },
+  {
+   "lat": -25.5,
+   "lon": 101.51857322366544,
+   "gc_from_subsat_nmi_sphere": 2659.8432434367137
+  },
+  {
+   "lat": -26.0,
+   "lon": 101.19164390880698,
+   "gc_from_subsat_nmi_sphere": 2659.943920230048
+  },
+  {
+   "lat": -26.5,
+   "lon": 100.85351048258954,
+   "gc_from_subsat_nmi_sphere": 2660.045928818216
+  },
+  {
+   "lat": -27.0,
+   "lon": 100.50372338979903,
+   "gc_from_subsat_nmi_sphere": 2660.1492387511103
+  },
+  {
+   "lat": -27.5,
+   "lon": 100.14179970412383,
+   "gc_from_subsat_nmi_sphere": 2660.2538191796857
+  },
+  {
+   "lat": -28.0,
+   "lon": 99.76721969155611,
+   "gc_from_subsat_nmi_sphere": 2660.359638865332
+  },
+  {
+   "lat": -28.5,
+   "lon": 99.3794228918018,
+   "gc_from_subsat_nmi_sphere": 2660.466666189343
+  },
+  {
+   "lat": -29.0,
+   "lon": 98.97780363173123,
+   "gc_from_subsat_nmi_sphere": 2660.57486916252
+  },
+  {
+   "lat": -29.5,
+   "lon": 98.56170586603528,
+   "gc_from_subsat_nmi_sphere": 2660.684215434878
+  },
+  {
+   "lat": -30.0,
+   "lon": 98.1304172164264,
+   "gc_from_subsat_nmi_sphere": 2660.7946723054474
+  },
+  {
+   "lat": -30.5,
+   "lon": 97.68316205040054,
+   "gc_from_subsat_nmi_sphere": 2660.906206732228
+  },
+  {
+   "lat": -31.0,
+   "lon": 97.21909340165772,
+   "gc_from_subsat_nmi_sphere": 2661.01878534219
+  },
+  {
+   "lat": -31.5,
+   "lon": 96.73728348390924,
+   "gc_from_subsat_nmi_sphere": 2661.1323744414117
+  },
+  {
+   "lat": -32.0,
+   "lon": 96.23671248397167,
+   "gc_from_subsat_nmi_sphere": 2661.2469400253162
+  },
+  {
+   "lat": -32.5,
+   "lon": 95.71625523315703,
+   "gc_from_subsat_nmi_sphere": 2661.36244778898
+  },
+  {
+   "lat": -33.0,
+   "lon": 95.17466524001927,
+   "gc_from_subsat_nmi_sphere": 2661.4788631375377
+  },
+  {
+   "lat": -33.5,
+   "lon": 94.61055541094984,
+   "gc_from_subsat_nmi_sphere": 2661.596151196711
+  },
+  {
+   "lat": -34.0,
+   "lon": 94.02237457097698,
+   "gc_from_subsat_nmi_sphere": 2661.7142768233603
+  },
+  {
+   "lat": -34.5,
+   "lon": 93.40837860015228,
+   "gc_from_subsat_nmi_sphere": 2661.833204616178
+  },
+  {
+   "lat": -35.0,
+   "lon": 92.76659458270393,
+   "gc_from_subsat_nmi_sphere": 2661.952898926418
+  },
+  {
+   "lat": -35.5,
+   "lon": 92.09477576729745,
+   "gc_from_subsat_nmi_sphere": 2662.073323868727
+  },
+  {
+   "lat": -36.0,
+   "lon": 91.3903442632234,
+   "gc_from_subsat_nmi_sphere": 2662.19444333202
+  },
+  {
+   "lat": -36.5,
+   "lon": 90.65031709674952,
+   "gc_from_subsat_nmi_sphere": 2662.316220990477
+  },
+  {
+   "lat": -37.0,
+   "lon": 89.87120927056438,
+   "gc_from_subsat_nmi_sphere": 2662.4386203145214
+  },
+  {
+   "lat": -37.5,
+   "lon": 89.04890437224029,
+   "gc_from_subsat_nmi_sphere": 2662.5616045819393
+  },
+  {
+   "lat": -38.0,
+   "lon": 88.17847829343663,
+   "gc_from_subsat_nmi_sphere": 2662.685136889035
+  },
+  {
+   "lat": -38.5,
+   "lon": 87.25395332841671,
+   "gc_from_subsat_nmi_sphere": 2662.8091801617998
+  },
+  {
+   "lat": -39.0,
+   "lon": 86.26794558034598,
+   "gc_from_subsat_nmi_sphere": 2662.9336971671923
+  },
+  {
+   "lat": -39.5,
+   "lon": 85.21114266705834,
+   "gc_from_subsat_nmi_sphere": 2663.0586505244382
+  },
+  {
+   "lat": -40.0,
+   "lon": 84.07149923632457,
+   "gc_from_subsat_nmi_sphere": 2663.1840027163494
+  }
+ ],
+ "sensitivity_lon_shift_deg_at_h10km_lat35": 0.12998936647818482
+}

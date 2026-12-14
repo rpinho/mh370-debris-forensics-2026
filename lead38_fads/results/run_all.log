@@ -1,0 +1,207 @@
+./ne/ne_50m_land.README.html: OK
+./ne/ne_50m_land.VERSION.txt: OK
+./ne/ne_50m_land.cpg: OK
+./ne/ne_50m_land.dbf: OK
+./ne/ne_50m_land.prj: OK
+./ne/ne_50m_land.shp: OK
+./ne/ne_50m_land.shx: OK
+./ne/ne_50m_land.zip: OK
+./papers/arxiv1811.09315.pdf: OK
+./papers/arxiv1811.09315.txt: OK
+./papers/ashton2015_table3_ecef_krpr.txt: OK
+./papers/imzilen2019_drifters.pdf: OK
+./papers/imzilen2019_drifters.txt: OK
+./papers/imzilen2021_beach.pdf: OK
+./papers/imzilen2021_beach.txt: OK
+./papers/imzilen2023_sim.pdf: OK
+./papers/imzilen2023_sim.txt: OK
+./papers/inmarsat_log_p41_cfinch.txt: OK
+./papers/maufroy2015.xml: OK
+7fba13e6c1dc9573a403c36d8fdbad7bc50f488276ec6814ec8c750861702b43  ../shared/ascat_wind_2014_2016_filled.nc
+6185b102cbec661f624ce6db353cb9bc9ebafb31defff5d83ff2c1eed4ba167b  ../shared/debris_finds.csv
+subsat 0.535 64.464 range 37861.9 km
+ -20.0  104.48   2658.8 nmi
+ -22.0  103.53   2659.2 nmi
+ -24.0  102.44   2659.5 nmi
+ -26.0  101.19   2659.9 nmi
+ -28.0   99.77   2660.4 nmi
+ -30.0   98.13   2660.8 nmi
+ -32.0   96.24   2661.2 nmi
+ -34.0   94.02   2661.7 nmi
+ -36.0   91.39   2662.2 nmi
+ -38.0   88.18   2662.7 nmi
+ -40.0   84.07   2663.2 nmi
+PASS test_rows
+PASS test_fp_analytic
+PASS test_cdf_monotone
+PASS test_arc
+PASS test_window
+PASS test_horizon_guard
+PASS test_wind_filled
+PASS test_wind_raw_was_broken
+PASS test_score_horizon
+PASS test_weighted_matrix
+PASS test_cell_roundtrip
+half-B fraction reaching WIO coast <=900 d by planted lat: {'U': [0.769, 0.733, 0.859, 0.851, 0.847, 0.82, 0.788, 0.763, 0.735, 0.684, 0.68, 0.624, 0.593, 0.573, 0.56, 0.527, 0.489, 0.458, 0.441, 0.395, 0.355], 'D': [0.004, 0.004, 0.003, 0.003, 0.004, 0.002, 0.002, 0.001, 0.0, 0.001, 0.0, 0.001, 0.0, 0.001, 0.0, 0.0, 0.0, 0.001, 0.0, 0.0, 0.0]}
+.venv/lib/python3.12/site-packages/numpy/lib/_nanfunctions_impl.py:1215: RuntimeWarning: All-NaN slice encountered
+  return fnb._ureduce(a, func=_nanmedian, keepdims=keepdims,
+lead38_fads/src/controls.py:151: RuntimeWarning: Mean of empty slice
+  'bias_by_lat': np.nanmean(err, 1).tolist(),
+10 {"genU_infU": [2.0, 0.8482380952380952], "genD_infD": [7.5, 0.047619047619047616], "genU_infD": [10.0, 0.04776190476190476], "genD_infU": [8.0, 0.09347619047619048], "null_mixture_U": [43.50193557436319, 0.25], "null_mixture_D": [39.53766808924745, 0.5303643724696356]}
+20 {"genU_infU": [2.0, 0.7213809523809523], "genD_infD": [7.5, 0.047619047619047616], "genU_infD": [10.0, 0.047619047619047616], "genD_infU": [8.0, 0.07061904761904762], "null_mixture_U": [71.57845779738791, 0.318], "null_mixture_D": [72.6425943947729, 0.629973474801061]}
+30 {"genU_infU": [2.0, 0.6338571428571429], "genD_infD": [7.5, 0.047619047619047616], "genU_infD": [10.0, 0.047619047619047616], "genD_infU": [8.0, 0.055857142857142855], "null_mixture_U": [95.81136912789226, 0.365], "null_mixture_D": [106.33598615190662, 0.6355140186915887]}
+D R/M P<=508d [0. 0. 0. 0. 0. 0.] M/T P<=730d [0.001 0.    0.    0.    0.    0.   ]
+U R/M P<=508d [0.049 0.07  0.055 0.03  0.009 0.001] M/T P<=730d [0.521 0.459 0.312 0.196 0.099 0.047]
+U+1% R/M P<=508d [0.007 0.031 0.079 0.09  0.055 0.015] M/T P<=730d [0.392 0.533 0.549 0.484 0.397 0.276]
+U+2% R/M P<=508d [0.001 0.009 0.063 0.106 0.089 0.026] M/T P<=730d [0.157 0.367 0.543 0.57  0.516 0.27 ]
+mix_w0.25 R/M P<=508d [0.005 0.002 0.001 0.    0.    0.   ] M/T P<=730d [0.03  0.013 0.004 0.001 0.    0.   ]
+mix_w0.5 R/M P<=508d [0.033 0.021 0.007 0.002 0.001 0.   ] M/T P<=730d [0.18  0.104 0.044 0.018 0.006 0.001]
+mix_w0.75 R/M P<=508d [0.061 0.058 0.03  0.011 0.003 0.   ] M/T P<=730d [0.394 0.286 0.157 0.082 0.032 0.01 ]
+D_seasonal R/M P<=508d [0. 0. 0. 0. 0. 0.] M/T P<=730d [0.001 0.    0.    0.    0.    0.   ]
+U_seasonal R/M P<=508d [0.067 0.088 0.067 0.034 0.008 0.001] M/T P<=730d [0.462 0.401 0.273 0.194 0.115 0.06 ]
+drogued_at_start {'n_starts': 170, 'n_drifters': 91, 'n_tracked_>=508d': 59, 'n_reach_WIO_coast': 37, 'n_reach_RM': 4, 'n_reach_MT': 14} [293, 298, 325, 328, 331, 343, 348, 382, 388, 398, 405, 414, 431, 448, 461]
+undrogued_at_start {'n_starts': 489, 'n_drifters': 252, 'n_tracked_>=508d': 112, 'n_reach_WIO_coast': 165, 'n_reach_RM': 19, 'n_reach_MT': 63} [186, 188, 195, 198, 198, 199, 203, 204, 205, 207, 209, 212, 215, 220, 222]
+drogued_at_start_MarApr {'n_starts': 24, 'n_drifters': 23, 'n_tracked_>=508d': 13, 'n_reach_WIO_coast': 6, 'n_reach_RM': 0, 'n_reach_MT': 3} [325, 461, 511, 518, 862, 867]
+undrogued_at_start_MarApr {'n_starts': 84, 'n_drifters': 83, 'n_tracked_>=508d': 15, 'n_reach_WIO_coast': 24, 'n_reach_RM': 3, 'n_reach_MT': 9} [188, 199, 204, 220, 242, 258, 264, 294, 303, 332, 335, 348, 460, 460, 465]
+all_lat_-20_-25 {'n_starts': 126, 'n_drifters': 98, 'n_tracked_>=508d': 16, 'n_reach_WIO_coast': 40, 'n_reach_RM': 4, 'n_reach_MT': 18} [186, 188, 195, 198, 198, 199, 205, 207, 215, 220, 222, 230, 232, 233, 240]
+all_lat_-25_-30 {'n_starts': 169, 'n_drifters': 129, 'n_tracked_>=508d': 30, 'n_reach_WIO_coast': 57, 'n_reach_RM': 3, 'n_reach_MT': 25} [203, 204, 209, 212, 223, 224, 236, 237, 247, 250, 255, 258, 258, 262, 267]
+all_lat_-30_-35 {'n_starts': 182, 'n_drifters': 116, 'n_tracked_>=508d': 54, 'n_reach_WIO_coast': 51, 'n_reach_RM': 11, 'n_reach_MT': 19} [247, 264, 272, 303, 322, 332, 348, 361, 363, 373, 395, 398, 405, 411, 426]
+all_lat_-35_-40 {'n_starts': 182, 'n_drifters': 124, 'n_tracked_>=508d': 71, 'n_reach_WIO_coast': 54, 'n_reach_RM': 5, 'n_reach_MT': 15} [366, 400, 402, 423, 460, 464, 465, 465, 467, 477, 483, 484, 503, 516, 519]
+half-B fraction reaching WIO coast <=900 d by planted lat: {'U': [0.769, 0.733, 0.859, 0.851, 0.847, 0.82, 0.788, 0.763, 0.735, 0.684, 0.68, 0.624, 0.593, 0.573, 0.56, 0.527, 0.489, 0.458, 0.441, 0.395, 0.355], 'D': [0.004, 0.004, 0.003, 0.003, 0.004, 0.002, 0.002, 0.001, 0.0, 0.001, 0.0, 0.001, 0.0, 0.001, 0.0, 0.0, 0.0, 0.001, 0.0, 0.0, 0.0]}
+.venv/lib/python3.12/site-packages/numpy/lib/_nanfunctions_impl.py:1215: RuntimeWarning: All-NaN slice encountered
+  return fnb._ureduce(a, func=_nanmedian, keepdims=keepdims,
+lead38_fads/src/controls.py:151: RuntimeWarning: Mean of empty slice
+  'bias_by_lat': np.nanmean(err, 1).tolist(),
+18 {"genU_infU": [2.0, 0.7457619047619047], "genD_infD": [7.5, 0.047619047619047616], "genU_infD": [10.0, 0.047619047619047616], "genD_infU": [8.0, 0.076], "null_mixture_U": [63.98173575784973, 0.321], "null_mixture_D": [66.05842133700892, 0.5966494845360825]}
+strict D best -20.0 support (-20.0, -20.0) R 70.96 | cum best -20.0 (-20.0, -20.0)
+strict U best -31.0 support (-28.0, -34.0) R 20.39 | cum best -23.0 (-22.0, -26.0)
+strict U+1% best -37.0 support (-35.0, -38.0) R 61.14 | cum best -29.0 (-27.0, -34.0)
+strict U+2% best -37.0 support (-36.0, -37.0) R 68.94 | cum best -33.0 (-31.0, -35.0)
+strict mix_w0.25 best -20.0 support (-20.0, -20.0) R 82.64 | cum best -20.0 (-20.0, -20.0)
+strict mix_w0.5 best -20.0 support (-20.0, -22.0) R 64.19 | cum best -20.0 (-20.0, -21.0)
+strict mix_w0.75 best -26.0 support (-22.0, -29.0) R 33.93 | cum best -20.0 (-20.0, -23.0)
+all D best -20.0 support (-20.0, -20.0) R 120.16 | cum best -20.0 (-20.0, -20.0)
+all U best -34.0 support (-31.0, -36.0) R 47.45 | cum best -23.0 (-22.0, -25.0)
+all U+1% best -37.0 support (-37.0, -38.0) R 105.33 | cum best -31.0 (-28.0, -34.0)
+all U+2% best -37.0 support (-35.0, -37.0) R 113.96 | cum best -33.0 (-31.0, -35.0)
+all mix_w0.25 best -20.0 support (-20.0, -20.0) R 127.49 | cum best -20.0 (-20.0, -20.0)
+all mix_w0.5 best -20.0 support (-20.0, -22.0) R 85.7 | cum best -20.0 (-20.0, -21.0)
+all mix_w0.75 best -28.0 support (-27.0, -31.0) R 37.99 | cum best -20.0 (-20.0, -22.0)
+.venv/lib/python3.12/site-packages/numpy/lib/_nanfunctions_impl.py:1215: RuntimeWarning: All-NaN slice encountered
+  return fnb._ureduce(a, func=_nanmedian, keepdims=keepdims,
+lead38_fads/src/seeds.py:108: RuntimeWarning: Mean of empty slice
+  'C1_coverage_by_lat': np.nanmean(cov, 1).tolist() if np.isfinite(cov).any() else None,
+base D best -20.0 (-20.0, -20.0) R 71.0 | cum -20.0 | C1 err/cov 6.5 0.071 | null p95 61.9 | 5s
+base U best -31.0 (-28.0, -34.0) R 20.4 | cum -23.0 | C1 err/cov 2.0 0.737 | null p95 65.2 | 19s
+base U+1% best -37.0 (-35.0, -38.0) R 61.1 | cum -29.0 | C1 err/cov 1.0 0.747 | null p95 75.5 | 33s
+base U+2% best -37.0 (-36.0, -37.0) R 68.9 | cum -33.0 | C1 err/cov 2.0 0.575 | null p95 85.1 | 47s
+.venv/lib/python3.12/site-packages/numpy/lib/_nanfunctions_impl.py:1215: RuntimeWarning: All-NaN slice encountered
+  return fnb._ureduce(a, func=_nanmedian, keepdims=keepdims,
+lead38_fads/src/seeds.py:108: RuntimeWarning: Mean of empty slice
+  'C1_coverage_by_lat': np.nanmean(cov, 1).tolist() if np.isfinite(cov).any() else None,
+0 D best -20.0 (-20.0, -20.0) R 52.7 | cum -20.0 | C1 err/cov 8.0 0.059 | null p95 81.9 | 5s
+.venv/lib/python3.12/site-packages/numpy/lib/_nanfunctions_impl.py:1215: RuntimeWarning: All-NaN slice encountered
+  return fnb._ureduce(a, func=_nanmedian, keepdims=keepdims,
+lead38_fads/src/seeds.py:108: RuntimeWarning: Mean of empty slice
+  'C1_coverage_by_lat': np.nanmean(cov, 1).tolist() if np.isfinite(cov).any() else None,
+0 U best -32.0 (-29.0, -34.0) R 30.7 | cum -25.0 | C1 err/cov 2.0 0.712 | null p95 62.7 | 16s
+.venv/lib/python3.12/site-packages/numpy/lib/_nanfunctions_impl.py:1215: RuntimeWarning: All-NaN slice encountered
+  return fnb._ureduce(a, func=_nanmedian, keepdims=keepdims,
+lead38_fads/src/seeds.py:108: RuntimeWarning: Mean of empty slice
+  'C1_coverage_by_lat': np.nanmean(cov, 1).tolist() if np.isfinite(cov).any() else None,
+0 U+1% best -37.0 (-36.0, -38.0) R 81.4 | cum -31.0 | C1 err/cov 1.0 0.729 | null p95 74.3 | 27s
+.venv/lib/python3.12/site-packages/numpy/lib/_nanfunctions_impl.py:1215: RuntimeWarning: All-NaN slice encountered
+  return fnb._ureduce(a, func=_nanmedian, keepdims=keepdims,
+lead38_fads/src/seeds.py:108: RuntimeWarning: Mean of empty slice
+  'C1_coverage_by_lat': np.nanmean(cov, 1).tolist() if np.isfinite(cov).any() else None,
+0 U+2% best -37.0 (-37.0, -37.0) R 92.4 | cum -33.0 | C1 err/cov 1.0 0.616 | null p95 94.0 | 37s
+.venv/lib/python3.12/site-packages/numpy/lib/_nanfunctions_impl.py:1215: RuntimeWarning: All-NaN slice encountered
+  return fnb._ureduce(a, func=_nanmedian, keepdims=keepdims,
+lead38_fads/src/seeds.py:108: RuntimeWarning: Mean of empty slice
+  'C1_coverage_by_lat': np.nanmean(cov, 1).tolist() if np.isfinite(cov).any() else None,
+1 D best -20.0 (-20.0, -20.0) R 92.2 | cum -20.0 | C1 err/cov 6.0 0.111 | null p95 49.1 | 3s
+1 U best -31.0 (-28.0, -34.0) R 24.5 | cum -23.0 | C1 err/cov 2.0 0.625 | null p95 72.6 | 14s
+1 U+1% best -37.0 (-35.0, -38.0) R 63.7 | cum -29.0 | C1 err/cov 2.0 0.619 | null p95 79.9 | 25s
+1 U+2% best -37.0 (-36.0, -37.0) R 73.3 | cum -34.0 | C1 err/cov 2.0 0.457 | null p95 87.1 | 37s
+.venv/lib/python3.12/site-packages/numpy/lib/_nanfunctions_impl.py:1215: RuntimeWarning: All-NaN slice encountered
+  return fnb._ureduce(a, func=_nanmedian, keepdims=keepdims,
+lead38_fads/src/seeds.py:108: RuntimeWarning: Mean of empty slice
+  'C1_coverage_by_lat': np.nanmean(cov, 1).tolist() if np.isfinite(cov).any() else None,
+2 D best -20.0 (-20.0, -20.0) R 75.8 | cum -20.0 | C1 err/cov 9.0 0.053 | null p95 93.5 | 5s
+2 U best -31.0 (-28.0, -34.0) R 17.4 | cum -23.0 | C1 err/cov 3.0 0.434 | null p95 67.3 | 15s
+2 U+1% best -37.0 (-36.0, -38.0) R 66.2 | cum -30.0 | C1 err/cov 2.0 0.675 | null p95 75.9 | 27s
+2 U+2% best -37.0 (-37.0, -37.0) R 78.0 | cum -33.0 | C1 err/cov 2.0 0.577 | null p95 83.1 | 38s
+.venv/lib/python3.12/site-packages/numpy/lib/_nanfunctions_impl.py:1215: RuntimeWarning: All-NaN slice encountered
+  return fnb._ureduce(a, func=_nanmedian, keepdims=keepdims,
+lead38_fads/src/seeds.py:108: RuntimeWarning: Mean of empty slice
+  'C1_coverage_by_lat': np.nanmean(cov, 1).tolist() if np.isfinite(cov).any() else None,
+3 D best -20.0 (-20.0, -20.0) R 57.8 | cum -20.0 | C1 err/cov 8.5 0.078 | null p95 95.0 | 5s
+.venv/lib/python3.12/site-packages/numpy/lib/_nanfunctions_impl.py:1215: RuntimeWarning: All-NaN slice encountered
+  return fnb._ureduce(a, func=_nanmedian, keepdims=keepdims,
+lead38_fads/src/seeds.py:108: RuntimeWarning: Mean of empty slice
+  'C1_coverage_by_lat': np.nanmean(cov, 1).tolist() if np.isfinite(cov).any() else None,
+3 U best -30.0 (-28.0, -34.0) R 16.7 | cum -24.0 | C1 err/cov 2.0 0.638 | null p95 51.2 | 16s
+.venv/lib/python3.12/site-packages/numpy/lib/_nanfunctions_impl.py:1215: RuntimeWarning: All-NaN slice encountered
+  return fnb._ureduce(a, func=_nanmedian, keepdims=keepdims,
+lead38_fads/src/seeds.py:108: RuntimeWarning: Mean of empty slice
+  'C1_coverage_by_lat': np.nanmean(cov, 1).tolist() if np.isfinite(cov).any() else None,
+3 U+1% best -37.0 (-35.0, -38.0) R 68.1 | cum -32.0 | C1 err/cov 1.0 0.727 | null p95 65.3 | 27s
+.venv/lib/python3.12/site-packages/numpy/lib/_nanfunctions_impl.py:1215: RuntimeWarning: All-NaN slice encountered
+  return fnb._ureduce(a, func=_nanmedian, keepdims=keepdims,
+lead38_fads/src/seeds.py:108: RuntimeWarning: Mean of empty slice
+  'C1_coverage_by_lat': np.nanmean(cov, 1).tolist() if np.isfinite(cov).any() else None,
+3 U+2% best -37.0 (-36.0, -38.0) R 78.1 | cum -33.0 | C1 err/cov 1.0 0.581 | null p95 78.8 | 39s
+.venv/lib/python3.12/site-packages/numpy/lib/_nanfunctions_impl.py:1215: RuntimeWarning: All-NaN slice encountered
+  return fnb._ureduce(a, func=_nanmedian, keepdims=keepdims,
+lead38_fads/src/seeds.py:108: RuntimeWarning: Mean of empty slice
+  'C1_coverage_by_lat': np.nanmean(cov, 1).tolist() if np.isfinite(cov).any() else None,
+4 D best -20.0 (-20.0, -20.0) R 77.7 | cum -20.0 | C1 err/cov 6.0 0.091 | null p95 66.3 | 4s
+4 U best -32.0 (-29.0, -35.0) R 25.3 | cum -25.0 | C1 err/cov 2.0 0.624 | null p95 73.2 | 15s
+4 U+1% best -37.0 (-35.0, -38.0) R 71.5 | cum -31.0 | C1 err/cov 2.0 0.67 | null p95 75.6 | 26s
+4 U+2% best -37.0 (-36.0, -38.0) R 77.8 | cum -33.0 | C1 err/cov 2.0 0.48 | null p95 84.8 | 38s
+.venv/lib/python3.12/site-packages/numpy/lib/_nanfunctions_impl.py:1215: RuntimeWarning: All-NaN slice encountered
+  return fnb._ureduce(a, func=_nanmedian, keepdims=keepdims,
+lead38_fads/src/seeds.py:108: RuntimeWarning: Mean of empty slice
+  'C1_coverage_by_lat': np.nanmean(cov, 1).tolist() if np.isfinite(cov).any() else None,
+5 D best -20.0 (-20.0, -20.0) R 75.5 | cum -20.0 | C1 err/cov 6.0 0.077 | null p95 66.1 | 4s
+5 U best -31.0 (-29.0, -34.0) R 22.8 | cum -23.0 | C1 err/cov 2.0 0.72 | null p95 66.8 | 15s
+5 U+1% best -37.0 (-36.0, -38.0) R 72.5 | cum -29.0 | C1 err/cov 1.0 0.771 | null p95 76.3 | 26s
+5 U+2% best -37.0 (-37.0, -37.0) R 84.7 | cum -34.0 | C1 err/cov 2.0 0.54 | null p95 82.5 | 38s
+.venv/lib/python3.12/site-packages/numpy/lib/_nanfunctions_impl.py:1215: RuntimeWarning: All-NaN slice encountered
+  return fnb._ureduce(a, func=_nanmedian, keepdims=keepdims,
+lead38_fads/src/seeds.py:108: RuntimeWarning: Mean of empty slice
+  'C1_coverage_by_lat': np.nanmean(cov, 1).tolist() if np.isfinite(cov).any() else None,
+6 D best -20.0 (-20.0, -20.0) R 87.0 | cum -20.0 | C1 err/cov 5.0 0.474 | null p95 32.6 | 4s
+6 U best -30.0 (-28.0, -33.0) R 20.9 | cum -23.0 | C1 err/cov 2.0 0.642 | null p95 62.8 | 14s
+6 U+1% best -37.0 (-35.0, -38.0) R 74.0 | cum -32.0 | C1 err/cov 2.0 0.652 | null p95 75.7 | 25s
+6 U+2% best -37.0 (-36.0, -37.0) R 89.5 | cum -33.0 | C1 err/cov 2.0 0.565 | null p95 86.9 | 36s
+.venv/lib/python3.12/site-packages/numpy/lib/_nanfunctions_impl.py:1215: RuntimeWarning: All-NaN slice encountered
+  return fnb._ureduce(a, func=_nanmedian, keepdims=keepdims,
+lead38_fads/src/seeds.py:108: RuntimeWarning: Mean of empty slice
+  'C1_coverage_by_lat': np.nanmean(cov, 1).tolist() if np.isfinite(cov).any() else None,
+7 D best -20.0 (-20.0, -20.0) R 78.7 | cum -20.0 | C1 err/cov 8.0 0.059 | null p95 80.5 | 5s
+7 U best -30.0 (-28.0, -34.0) R 22.4 | cum -23.0 | C1 err/cov 2.0 0.642 | null p95 69.0 | 17s
+7 U+1% best -37.0 (-35.0, -38.0) R 64.5 | cum -29.0 | C1 err/cov 1.0 0.685 | null p95 79.5 | 29s
+7 U+2% best -37.0 (-37.0, -37.0) R 74.8 | cum -33.0 | C1 err/cov 2.0 0.482 | null p95 89.1 | 40s
+.venv/lib/python3.12/site-packages/numpy/lib/_nanfunctions_impl.py:1215: RuntimeWarning: All-NaN slice encountered
+  return fnb._ureduce(a, func=_nanmedian, keepdims=keepdims,
+lead38_fads/src/seeds.py:108: RuntimeWarning: Mean of empty slice
+  'C1_coverage_by_lat': np.nanmean(cov, 1).tolist() if np.isfinite(cov).any() else None,
+8 D best -20.0 (-20.0, -20.0) R 92.7 | cum -20.0 | C1 err/cov 7.0 0.067 | null p95 105.2 | 4s
+8 U best -30.0 (-27.0, -33.0) R 18.6 | cum -23.0 | C1 err/cov 2.0 0.722 | null p95 53.4 | 16s
+8 U+1% best -37.0 (-35.0, -38.0) R 60.7 | cum -31.0 | C1 err/cov 2.0 0.612 | null p95 69.9 | 27s
+8 U+2% best -37.0 (-35.0, -37.0) R 75.7 | cum -33.0 | C1 err/cov 2.0 0.458 | null p95 89.1 | 38s
+.venv/lib/python3.12/site-packages/numpy/lib/_nanfunctions_impl.py:1215: RuntimeWarning: All-NaN slice encountered
+  return fnb._ureduce(a, func=_nanmedian, keepdims=keepdims,
+lead38_fads/src/seeds.py:108: RuntimeWarning: Mean of empty slice
+  'C1_coverage_by_lat': np.nanmean(cov, 1).tolist() if np.isfinite(cov).any() else None,
+9 D best -20.0 (-20.0, -20.0) R 66.7 | cum -20.0 | C1 err/cov 5.5 0.1 | null p95 75.8 | 4s
+9 U best -32.0 (-29.0, -35.0) R 24.3 | cum -25.0 | C1 err/cov 2.0 0.791 | null p95 55.3 | 15s
+9 U+1% best -37.0 (-36.0, -38.0) R 67.0 | cum -32.0 | C1 err/cov 1.0 0.695 | null p95 70.1 | 26s
+9 U+2% best -37.0 (-35.0, -37.0) R 70.0 | cum -33.0 | C1 err/cov 2.0 0.53 | null p95 78.9 | 38s
+D best {'median': -20.0, 'min': -20.0, 'max': -20.0, 'n': 10} R {'median': 76.74823869738381, 'min': 52.676777983879276, 'max': 92.70257479349027, 'n': 10} p95 {'median': 78.15666178888858, 'min': 32.57704739020575, 'max': 105.22933219066661, 'n': 10} cum {'median': -20.0, 'min': -20.0, 'max': -20.0, 'n': 10} C1cov {'median': 0.07768376068376068, 'min': 0.05263157894736842, 'max': 0.47384615384615386, 'n': 10} fracR>p95 0.4 claim 0.0
+U best {'median': -31.0, 'min': -32.0, 'max': -30.0, 'n': 10} R {'median': 22.601988045498455, 'min': 16.71138072727038, 'max': 30.659226642297853, 'n': 10} p95 {'median': 64.81285391630604, 'min': 51.212111006432856, 'max': 73.1810064884518, 'n': 10} cum {'median': -23.0, 'min': -25.0, 'max': -23.0, 'n': 10} C1cov {'median': 0.6415952380952381, 'min': 0.43447619047619046, 'max': 0.7910952380952381, 'n': 10} fracR>p95 0.0 claim 0.0
+U+1% best {'median': -37.0, 'min': -37.0, 'max': -37.0, 'n': 10} R {'median': 67.51794547289575, 'min': 60.734838811318355, 'max': 81.44214678700962, 'n': 10} p95 {'median': 75.65030176851909, 'min': 65.32270826632775, 'max': 79.90150072453159, 'n': 10} cum {'median': -31.0, 'min': -32.0, 'max': -29.0, 'n': 10} C1cov {'median': 0.6799999999999999, 'min': 0.6115238095238095, 'max': 0.7710952380952381, 'n': 10} fracR>p95 0.2 claim 0.0
+U+2% best {'median': -37.0, 'min': -37.0, 'max': -37.0, 'n': 10} R {'median': 77.90830702302287, 'min': 69.96615793048397, 'max': 92.42703481704986, 'n': 10} p95 {'median': 85.83664605713737, 'min': 78.75267393807225, 'max': 94.04873690236957, 'n': 10} cum {'median': -33.0, 'min': -34.0, 'max': -33.0, 'n': 10} C1cov {'median': 0.535047619047619, 'min': 0.4573333333333333, 'max': 0.61605, 'n': 10} fracR>p95 0.2 claim 0.0
+figures written
+figures written (seeds)

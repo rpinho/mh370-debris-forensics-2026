@@ -1,0 +1,293 @@
+single_run prim N C B -36.5 -29.5 -20.5 D 16.0 edge -30.5 dBC 7.97 | w1 N C B -39.5 -39.5 -37.5 D 2.0 edge -39.5 dBC 8.13 | c2 {'ll_joint': 0.47, 'll_joint_trunc': 0.245} 16.3s
+seed_000 prim N C B -37.5 -28.5 -20.5 D 17.0 edge -28.5 dBC 8.22 | w1 N C B -39.5 -38.5 -35.5 D 4.0 edge -39.5 dBC 8.66 | c2 {'ll_joint': 0.491, 'll_joint_trunc': 0.258} 13.3s
+seed_001 prim N C B -38.5 -30.5 -20.5 D 18.0 edge -31.5 dBC 7.17 | w1 N C B -39.5 -39.5 -39.5 D 0.0 edge -39.5 dBC 7.85 | c2 {'ll_joint': 0.463, 'll_joint_trunc': 0.265} 14.3s
+seed_002 prim N C B -38.5 -29.5 -24.5 D 14.0 edge -30.5 dBC 7.61 | w1 N C B -39.5 -39.5 -39.5 D 0.0 edge -39.5 dBC 7.91 | c2 {'ll_joint': 0.466, 'll_joint_trunc': 0.256} 14.7s
+seed_003 prim N C B -36.5 -28.5 -20.5 D 16.0 edge -29.5 dBC 8.21 | w1 N C B -39.5 -39.5 -37.5 D 2.0 edge -39.5 dBC 8.11 | c2 {'ll_joint': 0.469, 'll_joint_trunc': 0.248} 14.9s
+seed_004 prim N C B -36.5 -29.5 -20.5 D 16.0 edge -25.5 dBC 9.19 | w1 N C B -39.5 -39.5 -39.5 D 0.0 edge -39.5 dBC 7.8 | c2 {'ll_joint': 0.468, 'll_joint_trunc': 0.234} 14.7s
+seed_005 prim N C B -39.5 -31.5 -27.5 D 12.0 edge -30.5 dBC 8.54 | w1 N C B -39.5 -39.5 -37.5 D 2.0 edge -39.5 dBC 8.48 | c2 {'ll_joint': 0.446, 'll_joint_trunc': 0.255} 14.4s
+seed_006 prim N C B -36.5 -29.5 -20.5 D 16.0 edge -30.5 dBC 8.54 | w1 N C B -39.5 -39.5 -39.5 D 0.0 edge -39.5 dBC 8.06 | c2 {'ll_joint': 0.464, 'll_joint_trunc': 0.256} 14.2s
+seed_007 prim N C B -38.5 -30.5 -20.5 D 18.0 edge -29.5 dBC 8.97 | w1 N C B -39.5 -39.5 -38.5 D 1.0 edge -39.5 dBC 7.88 | c2 {'ll_joint': 0.467, 'll_joint_trunc': 0.257} 14.7s
+seed_008 prim N C B -36.5 -28.5 -20.5 D 16.0 edge -27.5 dBC 8.74 | w1 N C B -39.5 -39.5 -36.5 D 3.0 edge -39.5 dBC 8.63 | c2 {'ll_joint': 0.459, 'll_joint_trunc': 0.261} 14.6s
+seed_009 prim N C B -39.5 -32.5 -27.5 D 12.0 edge -32.5 dBC 8.3 | w1 N C B -39.5 -38.5 -38.5 D 1.0 edge -39.5 dBC 8.63 | c2 {'ll_joint': 0.46, 'll_joint_trunc': 0.257} 14.3s
+seed_010 prim N C B -36.5 -28.5 -21.5 D 15.0 edge -30.5 dBC 8.97 | w1 N C B -39.5 -39.5 -37.5 D 2.0 edge -39.5 dBC 8.63 | c2 {'ll_joint': 0.467, 'll_joint_trunc': 0.257} 14.7s
+seed_011 prim N C B -36.5 -28.5 -20.5 D 16.0 edge -28.5 dBC 8.46 | w1 N C B -39.5 -37.5 -35.5 D 4.0 edge -39.5 dBC 8.4 | c2 {'ll_joint': 0.463, 'll_joint_trunc': 0.253} 14.2s
+seed_012 prim N C B -38.5 -30.5 -20.5 D 18.0 edge -30.5 dBC 8.27 | w1 N C B -39.5 -39.5 -37.5 D 2.0 edge -39.5 dBC 8.28 | c2 {'ll_joint': 0.462, 'll_joint_trunc': 0.258} 14.5s
+seed_013 prim N C B -36.5 -29.5 -26.5 D 10.0 edge -31.5 dBC 7.88 | w1 N C B -39.5 -39.5 -39.5 D 0.0 edge -39.5 dBC 8.38 | c2 {'ll_joint': 0.459, 'll_joint_trunc': 0.251} 14.4s
+seed_014 prim N C B -39.5 -30.5 -28.5 D 11.0 edge -31.5 dBC 7.66 | w1 N C B -39.5 -39.5 -36.5 D 3.0 edge -39.5 dBC 8.89 | c2 {'ll_joint': 0.446, 'll_joint_trunc': 0.248} 14.4s
+seed_015 prim N C B -36.5 -29.5 -25.5 D 11.0 edge -31.5 dBC 7.75 | w1 N C B -39.5 -39.5 -37.5 D 2.0 edge -39.5 dBC 7.79 | c2 {'ll_joint': 0.47, 'll_joint_trunc': 0.257} 14.0s
+seed_016 prim N C B -38.5 -29.5 -20.5 D 18.0 edge -30.5 dBC 8.4 | w1 N C B -39.5 -39.5 -38.5 D 1.0 edge -39.5 dBC 8.52 | c2 {'ll_joint': 0.452, 'll_joint_trunc': 0.261} 13.4s
+seed_017 prim N C B -37.5 -29.5 -20.5 D 17.0 edge -30.5 dBC 8.37 | w1 N C B -39.5 -39.5 -39.5 D 0.0 edge -39.5 dBC 8.56 | c2 {'ll_joint': 0.467, 'll_joint_trunc': 0.266} 13.5s
+seed_018 prim N C B -36.5 -28.5 -20.5 D 16.0 edge -27.5 dBC 9.32 | w1 N C B -39.5 -37.5 -35.5 D 4.0 edge -39.5 dBC 8.95 | c2 {'ll_joint': 0.477, 'll_joint_trunc': 0.252} 13.6s
+seed_019 prim N C B -36.5 -30.5 -24.5 D 12.0 edge -31.5 dBC 8.35 | w1 N C B -39.5 -39.5 -39.5 D 0.0 edge -39.5 dBC 8.07 | c2 {'ll_joint': 0.464, 'll_joint_trunc': 0.248} 13.7s
+seed_020 prim N C B -38.5 -31.5 -28.5 D 10.0 edge -32.5 dBC 8.67 | w1 N C B -39.5 -39.5 -39.5 D 0.0 edge -39.5 dBC 9.35 | c2 {'ll_joint': 0.457, 'll_joint_trunc': 0.257} 14.1s
+seed_021 prim N C B -35.5 -28.5 -21.5 D 14.0 edge -28.5 dBC 8.82 | w1 N C B -39.5 -39.5 -39.5 D 0.0 edge -39.5 dBC 8.05 | c2 {'ll_joint': 0.478, 'll_joint_trunc': 0.258} 14.3s
+seed_022 prim N C B -35.5 -28.5 -20.5 D 15.0 edge -29.5 dBC 7.72 | w1 N C B -39.5 -39.5 -37.5 D 2.0 edge -39.5 dBC 8.42 | c2 {'ll_joint': 0.471, 'll_joint_trunc': 0.257} 14.3s
+seed_023 prim N C B -36.5 -28.5 -20.5 D 16.0 edge -31.5 dBC 7.99 | w1 N C B -39.5 -39.5 -37.5 D 2.0 edge -39.5 dBC 8.34 | c2 {'ll_joint': 0.479, 'll_joint_trunc': 0.246} 14.4s
+seed_024 prim N C B -35.5 -28.5 -21.5 D 14.0 edge -29.5 dBC 8.78 | w1 N C B -39.5 -39.5 -39.5 D 0.0 edge -39.5 dBC 8.36 | c2 {'ll_joint': 0.499, 'll_joint_trunc': 0.268} 14.4s
+seed_025 prim N C B -38.5 -29.5 -28.5 D 10.0 edge -31.5 dBC 7.5 | w1 N C B -39.5 -39.5 -39.5 D 0.0 edge -39.5 dBC 7.84 | c2 {'ll_joint': 0.445, 'll_joint_trunc': 0.266} 14.4s
+seed_026 prim N C B -39.5 -28.5 -27.5 D 12.0 edge -32.5 dBC 8.5 | w1 N C B -39.5 -39.5 -39.5 D 0.0 edge -39.5 dBC 9.37 | c2 {'ll_joint': 0.452, 'll_joint_trunc': 0.254} 13.7s
+seed_027 prim N C B -34.5 -27.5 -21.5 D 13.0 edge -26.5 dBC 9.76 | w1 N C B -39.5 -39.5 -35.5 D 4.0 edge -39.5 dBC 8.54 | c2 {'ll_joint': 0.473, 'll_joint_trunc': 0.251} 13.7s
+seed_028 prim N C B -36.5 -29.5 -20.5 D 16.0 edge -32.5 dBC 8.23 | w1 N C B -39.5 -39.5 -36.5 D 3.0 edge -39.5 dBC 9.0 | c2 {'ll_joint': 0.465, 'll_joint_trunc': 0.259} 13.7s
+seed_029 prim N C B -37.5 -28.5 -20.5 D 17.0 edge -29.5 dBC 8.9 | w1 N C B -39.5 -38.5 -36.5 D 3.0 edge -39.5 dBC 9.13 | c2 {'ll_joint': 0.462, 'll_joint_trunc': 0.257} 13.6s
+seed_030 prim N C B -38.5 -30.5 -27.5 D 11.0 edge -32.5 dBC 7.45 | w1 N C B -39.5 -39.5 -37.5 D 2.0 edge -39.5 dBC 8.28 | c2 {'ll_joint': 0.468, 'll_joint_trunc': 0.243} 13.4s
+seed_031 prim N C B -36.5 -28.5 -23.5 D 13.0 edge -31.5 dBC 7.47 | w1 N C B -39.5 -39.5 -39.5 D 0.0 edge -39.5 dBC 8.39 | c2 {'ll_joint': 0.473, 'll_joint_trunc': 0.243} 13.5s
+seed_032 prim N C B -37.5 -29.5 -25.5 D 12.0 edge -30.5 dBC 8.7 | w1 N C B -39.5 -39.5 -37.5 D 2.0 edge -39.5 dBC 9.05 | c2 {'ll_joint': 0.459, 'll_joint_trunc': 0.251} 13.6s
+seed_033 prim N C B -38.5 -30.5 -22.5 D 16.0 edge -31.5 dBC 7.66 | w1 N C B -39.5 -39.5 -38.5 D 1.0 edge -39.5 dBC 8.19 | c2 {'ll_joint': 0.478, 'll_joint_trunc': 0.248} 14.7s
+seed_034 prim N C B -36.5 -28.5 -20.5 D 16.0 edge -29.5 dBC 8.4 | w1 N C B -39.5 -39.5 -37.5 D 2.0 edge -39.5 dBC 8.09 | c2 {'ll_joint': 0.468, 'll_joint_trunc': 0.255} 14.5s
+seed_035 prim N C B -38.5 -27.5 -25.5 D 13.0 edge -31.5 dBC 7.78 | w1 N C B -39.5 -37.5 -37.5 D 2.0 edge -39.5 dBC 8.81 | c2 {'ll_joint': 0.459, 'll_joint_trunc': 0.243} 13.6s
+seed_036 prim N C B -38.5 -30.5 -23.5 D 15.0 edge -31.5 dBC 8.67 | w1 N C B -39.5 -39.5 -35.5 D 4.0 edge -39.5 dBC 9.3 | c2 {'ll_joint': 0.455, 'll_joint_trunc': 0.263} 14.5s
+seed_037 prim N C B -37.5 -28.5 -22.5 D 15.0 edge -30.5 dBC 8.34 | w1 N C B -39.5 -39.5 -36.5 D 3.0 edge -39.5 dBC 8.51 | c2 {'ll_joint': 0.462, 'll_joint_trunc': 0.256} 13.5s
+seed_038 prim N C B -36.5 -28.5 -23.5 D 13.0 edge -30.5 dBC 8.13 | w1 N C B -39.5 -37.5 -37.5 D 2.0 edge -39.5 dBC 8.9 | c2 {'ll_joint': 0.471, 'll_joint_trunc': 0.25} 14.1s
+seed_039 prim N C B -35.5 -30.5 -20.5 D 15.0 edge -31.5 dBC 7.36 | w1 N C B -39.5 -39.5 -37.5 D 2.0 edge -39.5 dBC 7.99 | c2 {'ll_joint': 0.475, 'll_joint_trunc': 0.25} 13.8s
+seed_040 prim N C B -38.5 -28.5 -20.5 D 18.0 edge -31.5 dBC 7.98 | w1 N C B -39.5 -39.5 -37.5 D 2.0 edge -39.5 dBC 8.38 | c2 {'ll_joint': 0.454, 'll_joint_trunc': 0.251} 14.0s
+seed_041 prim N C B -35.5 -29.5 -27.5 D 8.0 edge -31.5 dBC 7.52 | w1 N C B -39.5 -39.5 -37.5 D 2.0 edge -39.5 dBC 7.91 | c2 {'ll_joint': 0.461, 'll_joint_trunc': 0.26} 13.5s
+seed_042 prim N C B -36.5 -28.5 -21.5 D 15.0 edge -31.5 dBC 8.53 | w1 N C B -39.5 -39.5 -37.5 D 2.0 edge -39.5 dBC 8.69 | c2 {'ll_joint': 0.474, 'll_joint_trunc': 0.255} 13.2s
+seed_043 prim N C B -37.5 -28.5 -26.5 D 11.0 edge -30.5 dBC 7.82 | w1 N C B -39.5 -39.5 -36.5 D 3.0 edge -39.5 dBC 8.32 | c2 {'ll_joint': 0.474, 'll_joint_trunc': 0.248} 13.7s
+seed_044 prim N C B -36.5 -29.5 -24.5 D 12.0 edge -30.5 dBC 8.13 | w1 N C B -39.5 -39.5 -39.5 D 0.0 edge -39.5 dBC 8.03 | c2 {'ll_joint': 0.468, 'll_joint_trunc': 0.244} 13.3s
+seed_045 prim N C B -36.5 -28.5 -22.5 D 14.0 edge -27.5 dBC 9.59 | w1 N C B -39.5 -39.5 -35.5 D 4.0 edge -39.5 dBC 8.78 | c2 {'ll_joint': 0.465, 'll_joint_trunc': 0.245} 13.5s
+seed_046 prim N C B -36.5 -27.5 -21.5 D 15.0 edge -27.5 dBC 9.75 | w1 N C B -39.5 -39.5 -34.5 D 5.0 edge -39.5 dBC 8.58 | c2 {'ll_joint': 0.473, 'll_joint_trunc': 0.256} 13.3s
+seed_047 prim N C B -36.5 -28.5 -20.5 D 16.0 edge -30.5 dBC 8.21 | w1 N C B -39.5 -39.5 -39.5 D 0.0 edge -39.5 dBC 7.94 | c2 {'ll_joint': 0.465, 'll_joint_trunc': 0.247} 13.4s
+seed_048 prim N C B -38.5 -32.5 -23.5 D 15.0 edge -32.5 dBC 7.37 | w1 N C B -39.5 -39.5 -39.5 D 0.0 edge -39.5 dBC 8.08 | c2 {'ll_joint': 0.451, 'll_joint_trunc': 0.241} 13.0s
+seed_049 prim N C B -34.5 -27.5 -20.5 D 14.0 edge -27.5 dBC 9.77 | w1 N C B -39.5 -39.5 -36.5 D 3.0 edge -39.5 dBC 7.78 | c2 {'ll_joint': 0.478, 'll_joint_trunc': 0.26} 13.7s
+seed_050 prim N C B -38.5 -30.5 -20.5 D 18.0 edge -30.5 dBC 8.57 | w1 N C B -39.5 -39.5 -39.5 D 0.0 edge -39.5 dBC 8.43 | c2 {'ll_joint': 0.465, 'll_joint_trunc': 0.257} 14.7s
+seed_051 prim N C B -38.5 -31.5 -23.5 D 15.0 edge -31.5 dBC 8.18 | w1 N C B -39.5 -39.5 -39.5 D 0.0 edge -39.5 dBC 7.99 | c2 {'ll_joint': 0.454, 'll_joint_trunc': 0.25} 14.1s
+seed_052 prim N C B -38.5 -29.5 -20.5 D 18.0 edge -30.5 dBC 8.69 | w1 N C B -39.5 -39.5 -37.5 D 2.0 edge -39.5 dBC 8.53 | c2 {'ll_joint': 0.46, 'll_joint_trunc': 0.252} 14.0s
+seed_053 prim N C B -37.5 -29.5 -23.5 D 14.0 edge -31.5 dBC 8.22 | w1 N C B -39.5 -39.5 -35.5 D 4.0 edge -39.5 dBC 8.5 | c2 {'ll_joint': 0.462, 'll_joint_trunc': 0.258} 14.2s
+seed_054 prim N C B -36.5 -28.5 -20.5 D 16.0 edge -30.5 dBC 8.05 | w1 N C B -39.5 -39.5 -37.5 D 2.0 edge -39.5 dBC 8.36 | c2 {'ll_joint': 0.465, 'll_joint_trunc': 0.263} 13.9s
+seed_055 prim N C B -38.5 -28.5 -23.5 D 15.0 edge -30.5 dBC 8.31 | w1 N C B -39.5 -39.5 -39.5 D 0.0 edge -39.5 dBC 8.05 | c2 {'ll_joint': 0.464, 'll_joint_trunc': 0.251} 13.3s
+seed_056 prim N C B -36.5 -28.5 -20.5 D 16.0 edge -28.5 dBC 8.58 | w1 N C B -39.5 -39.5 -37.5 D 2.0 edge -39.5 dBC 8.32 | c2 {'ll_joint': 0.475, 'll_joint_trunc': 0.251} 13.7s
+seed_057 prim N C B -36.5 -29.5 -24.5 D 12.0 edge -30.5 dBC 7.61 | w1 N C B -39.5 -39.5 -39.5 D 0.0 edge -39.5 dBC 7.92 | c2 {'ll_joint': 0.473, 'll_joint_trunc': 0.245} 13.0s
+seed_058 prim N C B -38.5 -29.5 -27.5 D 11.0 edge -30.5 dBC 7.52 | w1 N C B -39.5 -39.5 -39.5 D 0.0 edge -39.5 dBC 8.38 | c2 {'ll_joint': 0.461, 'll_joint_trunc': 0.247} 13.2s
+seed_059 prim N C B -38.5 -29.5 -20.5 D 18.0 edge -30.5 dBC 8.9 | w1 N C B -39.5 -39.5 -39.5 D 0.0 edge -39.5 dBC 8.68 | c2 {'ll_joint': 0.452, 'll_joint_trunc': 0.251} 13.6s
+seed_060 prim N C B -37.5 -30.5 -20.5 D 17.0 edge -30.5 dBC 8.05 | w1 N C B -39.5 -39.5 -39.5 D 0.0 edge -39.5 dBC 8.11 | c2 {'ll_joint': 0.47, 'll_joint_trunc': 0.259} 13.1s
+seed_061 prim N C B -37.5 -29.5 -26.5 D 11.0 edge -32.5 dBC 7.98 | w1 N C B -39.5 -39.5 -38.5 D 1.0 edge -39.5 dBC 8.73 | c2 {'ll_joint': 0.452, 'll_joint_trunc': 0.255} 13.1s
+seed_062 prim N C B -37.5 -28.5 -22.5 D 15.0 edge -29.5 dBC 9.01 | w1 N C B -39.5 -39.5 -36.5 D 3.0 edge -39.5 dBC 8.74 | c2 {'ll_joint': 0.471, 'll_joint_trunc': 0.24} 13.7s
+seed_063 prim N C B -38.5 -30.5 -27.5 D 11.0 edge -32.5 dBC 7.65 | w1 N C B -39.5 -39.5 -38.5 D 1.0 edge -39.5 dBC 8.69 | c2 {'ll_joint': 0.452, 'll_joint_trunc': 0.239} 13.4s
+seed_064 prim N C B -38.5 -28.5 -27.5 D 11.0 edge -32.5 dBC 7.11 | w1 N C B -39.5 -39.5 -37.5 D 2.0 edge -39.5 dBC 8.52 | c2 {'ll_joint': 0.455, 'll_joint_trunc': 0.262} 15.1s
+seed_065 prim N C B -36.5 -29.5 -20.5 D 16.0 edge -31.5 dBC 7.43 | w1 N C B -39.5 -39.5 -37.5 D 2.0 edge -39.5 dBC 7.75 | c2 {'ll_joint': 0.475, 'll_joint_trunc': 0.255} 13.6s
+seed_066 prim N C B -36.5 -30.5 -20.5 D 16.0 edge -30.5 dBC 8.19 | w1 N C B -39.5 -36.5 -36.5 D 3.0 edge -39.5 dBC 9.23 | c2 {'ll_joint': 0.452, 'll_joint_trunc': 0.257} 13.0s
+seed_067 prim N C B -36.5 -29.5 -25.5 D 11.0 edge -30.5 dBC 8.43 | w1 N C B -39.5 -39.5 -37.5 D 2.0 edge -39.5 dBC 8.72 | c2 {'ll_joint': 0.472, 'll_joint_trunc': 0.258} 13.2s
+seed_068 prim N C B -37.5 -28.5 -20.5 D 17.0 edge -29.5 dBC 8.25 | w1 N C B -39.5 -39.5 -36.5 D 3.0 edge -39.5 dBC 8.05 | c2 {'ll_joint': 0.479, 'll_joint_trunc': 0.245} 13.7s
+seed_069 prim N C B -36.5 -29.5 -23.5 D 13.0 edge -30.5 dBC 8.41 | w1 N C B -39.5 -39.5 -37.5 D 2.0 edge -39.5 dBC 8.19 | c2 {'ll_joint': 0.463, 'll_joint_trunc': 0.244} 13.5s
+seed_070 prim N C B -35.5 -30.5 -20.5 D 15.0 edge -30.5 dBC 8.2 | w1 N C B -39.5 -38.5 -37.5 D 2.0 edge -39.5 dBC 8.22 | c2 {'ll_joint': 0.485, 'll_joint_trunc': 0.259} 13.4s
+seed_071 prim N C B -34.5 -29.5 -20.5 D 14.0 edge -30.5 dBC 8.02 | w1 N C B -39.5 -39.5 -36.5 D 3.0 edge -39.5 dBC 7.84 | c2 {'ll_joint': 0.478, 'll_joint_trunc': 0.252} 13.0s
+seed_072 prim N C B -37.5 -29.5 -27.5 D 10.0 edge -31.5 dBC 8.57 | w1 N C B -39.5 -39.5 -36.5 D 3.0 edge -39.5 dBC 8.95 | c2 {'ll_joint': 0.457, 'll_joint_trunc': 0.247} 13.3s
+seed_073 prim N C B -35.5 -28.5 -20.5 D 15.0 edge -30.5 dBC 8.49 | w1 N C B -39.5 -39.5 -37.5 D 2.0 edge -39.5 dBC 8.52 | c2 {'ll_joint': 0.475, 'll_joint_trunc': 0.25} 13.4s
+seed_074 prim N C B -35.5 -28.5 -21.5 D 14.0 edge -30.5 dBC 8.69 | w1 N C B -39.5 -39.5 -36.5 D 3.0 edge -39.5 dBC 8.92 | c2 {'ll_joint': 0.467, 'll_joint_trunc': 0.241} 13.3s
+seed_075 prim N C B -38.5 -28.5 -20.5 D 18.0 edge -30.5 dBC 8.18 | w1 N C B -39.5 -39.5 -39.5 D 0.0 edge -39.5 dBC 8.51 | c2 {'ll_joint': 0.462, 'll_joint_trunc': 0.258} 13.4s
+seed_076 prim N C B -38.5 -27.5 -22.5 D 16.0 edge -28.5 dBC 8.99 | w1 N C B -39.5 -39.5 -36.5 D 3.0 edge -39.5 dBC 8.12 | c2 {'ll_joint': 0.47, 'll_joint_trunc': 0.247} 13.2s
+seed_077 prim N C B -38.5 -30.5 -28.5 D 10.0 edge -32.5 dBC 7.98 | w1 N C B -39.5 -39.5 -39.5 D 0.0 edge -39.5 dBC 8.72 | c2 {'ll_joint': 0.455, 'll_joint_trunc': 0.268} 13.3s
+seed_078 prim N C B -38.5 -28.5 -20.5 D 18.0 edge -29.5 dBC 8.12 | w1 N C B -39.5 -39.5 -38.5 D 1.0 edge -39.5 dBC 8.19 | c2 {'ll_joint': 0.454, 'll_joint_trunc': 0.25} 12.8s
+seed_079 prim N C B -34.5 -28.5 -21.5 D 13.0 edge -28.5 dBC 9.11 | w1 N C B -39.5 -39.5 -37.5 D 2.0 edge -39.5 dBC 8.28 | c2 {'ll_joint': 0.481, 'll_joint_trunc': 0.242} 12.5s
+seed_080 prim N C B -38.5 -29.5 -22.5 D 16.0 edge -31.5 dBC 8.02 | w1 N C B -39.5 -39.5 -39.5 D 0.0 edge -39.5 dBC 8.37 | c2 {'ll_joint': 0.468, 'll_joint_trunc': 0.249} 13.0s
+seed_081 prim N C B -37.5 -28.5 -21.5 D 16.0 edge -29.5 dBC 8.72 | w1 N C B -39.5 -39.5 -36.5 D 3.0 edge -39.5 dBC 8.69 | c2 {'ll_joint': 0.468, 'll_joint_trunc': 0.263} 17.4s
+seed_082 prim N C B -38.5 -29.5 -21.5 D 17.0 edge -30.5 dBC 8.25 | w1 N C B -39.5 -39.5 -39.5 D 0.0 edge -39.5 dBC 7.84 | c2 {'ll_joint': 0.473, 'll_joint_trunc': 0.26} 16.4s
+seed_083 prim N C B -38.5 -28.5 -22.5 D 16.0 edge -30.5 dBC 7.41 | w1 N C B -39.5 -39.5 -37.5 D 2.0 edge -39.5 dBC 8.13 | c2 {'ll_joint': 0.463, 'll_joint_trunc': 0.253} 15.1s
+seed_084 prim N C B -37.5 -29.5 -27.5 D 10.0 edge -32.5 dBC 7.85 | w1 N C B -39.5 -39.5 -36.5 D 3.0 edge -39.5 dBC 9.02 | c2 {'ll_joint': 0.452, 'll_joint_trunc': 0.253} 15.1s
+seed_085 prim N C B -37.5 -27.5 -24.5 D 13.0 edge -30.5 dBC 8.24 | w1 N C B -39.5 -39.5 -39.5 D 0.0 edge -39.5 dBC 7.78 | c2 {'ll_joint': 0.484, 'll_joint_trunc': 0.249} 15.3s
+seed_086 prim N C B -38.5 -30.5 -20.5 D 18.0 edge -30.5 dBC 8.16 | w1 N C B -39.5 -39.5 -39.5 D 0.0 edge -39.5 dBC 8.24 | c2 {'ll_joint': 0.465, 'll_joint_trunc': 0.251} 15.5s
+seed_087 prim N C B -37.5 -29.5 -20.5 D 17.0 edge -30.5 dBC 8.16 | w1 N C B -39.5 -37.5 -36.5 D 3.0 edge -39.5 dBC 8.7 | c2 {'ll_joint': 0.474, 'll_joint_trunc': 0.254} 15.5s
+seed_088 prim N C B -36.5 -29.5 -22.5 D 14.0 edge -29.5 dBC 9.02 | w1 N C B -39.5 -39.5 -37.5 D 2.0 edge -39.5 dBC 8.51 | c2 {'ll_joint': 0.475, 'll_joint_trunc': 0.239} 15.4s
+seed_089 prim N C B -38.5 -32.5 -20.5 D 18.0 edge -33.5 dBC 7.24 | w1 N C B -39.5 -39.5 -39.5 D 0.0 edge -39.5 dBC 8.4 | c2 {'ll_joint': 0.444, 'll_joint_trunc': 0.253} 15.6s
+seed_090 prim N C B -36.5 -29.5 -23.5 D 13.0 edge -30.5 dBC 8.61 | w1 N C B -39.5 -39.5 -37.5 D 2.0 edge -39.5 dBC 8.19 | c2 {'ll_joint': 0.484, 'll_joint_trunc': 0.255} 15.1s
+seed_091 prim N C B -38.5 -28.5 -20.5 D 18.0 edge -30.5 dBC 8.25 | w1 N C B -39.5 -39.5 -39.5 D 0.0 edge -39.5 dBC 8.56 | c2 {'ll_joint': 0.469, 'll_joint_trunc': 0.256} 13.8s
+seed_092 prim N C B -36.5 -29.5 -24.5 D 12.0 edge -30.5 dBC 8.36 | w1 N C B -39.5 -39.5 -39.5 D 0.0 edge -39.5 dBC 8.3 | c2 {'ll_joint': 0.466, 'll_joint_trunc': 0.254} 14.0s
+seed_093 prim N C B -36.5 -28.5 -22.5 D 14.0 edge -29.5 dBC 8.46 | w1 N C B -39.5 -39.5 -37.5 D 2.0 edge -39.5 dBC 7.97 | c2 {'ll_joint': 0.47, 'll_joint_trunc': 0.251} 14.3s
+seed_094 prim N C B -37.5 -28.5 -20.5 D 17.0 edge -30.5 dBC 7.81 | w1 N C B -39.5 -39.5 -39.5 D 0.0 edge -39.5 dBC 8.15 | c2 {'ll_joint': 0.464, 'll_joint_trunc': 0.243} 14.9s
+seed_095 prim N C B -35.5 -30.5 -26.5 D 9.0 edge -31.5 dBC 8.14 | w1 N C B -39.5 -39.5 -39.5 D 0.0 edge -39.5 dBC 8.1 | c2 {'ll_joint': 0.462, 'll_joint_trunc': 0.257} 14.6s
+seed_096 prim N C B -37.5 -30.5 -27.5 D 10.0 edge -32.5 dBC 7.44 | w1 N C B -39.5 -39.5 -39.5 D 0.0 edge -39.5 dBC 8.23 | c2 {'ll_joint': 0.486, 'll_joint_trunc': 0.258} 14.8s
+seed_097 prim N C B -38.5 -28.5 -24.5 D 14.0 edge -30.5 dBC 8.3 | w1 N C B -39.5 -39.5 -37.5 D 2.0 edge -39.5 dBC 8.76 | c2 {'ll_joint': 0.456, 'll_joint_trunc': 0.248} 14.4s
+seed_098 prim N C B -37.5 -30.5 -20.5 D 17.0 edge -31.5 dBC 7.66 | w1 N C B -39.5 -39.5 -38.5 D 1.0 edge -39.5 dBC 7.85 | c2 {'ll_joint': 0.478, 'll_joint_trunc': 0.256} 14.0s
+seed_099 prim N C B -37.5 -28.5 -20.5 D 17.0 edge -30.5 dBC 9.15 | w1 N C B -39.5 -38.5 -36.5 D 3.0 edge -39.5 dBC 9.04 | c2 {'ll_joint': 0.465, 'll_joint_trunc': 0.26} 14.2s
+{
+ "n_seeds": 100,
+ "south_claim_lat": -32.5,
+ "primary": {
+  "N": {
+   "single_run": -36.5,
+   "median": -37.5,
+   "min": -39.5,
+   "max": -34.5,
+   "q05": -38.5,
+   "q95": -35.5
+  },
+  "C": {
+   "single_run": -29.5,
+   "median": -29.5,
+   "min": -32.5,
+   "max": -27.5,
+   "q05": -31.5,
+   "q95": -27.5
+  },
+  "B": {
+   "single_run": -20.5,
+   "median": -21.5,
+   "min": -28.5,
+   "max": -20.5,
+   "q05": -27.5,
+   "q95": -20.5
+  },
+  "D_BN": {
+   "single_run": 16.0,
+   "median": 15.0,
+   "min": 8.0,
+   "max": 18.0,
+   "q05": 10.0,
+   "q95": 18.0
+  },
+  "D_BN_time_only": {
+   "single_run": 10.0,
+   "median": 10.0,
+   "min": 4.0,
+   "max": 18.0,
+   "q05": 7.0,
+   "q95": 17.0
+  },
+  "B_south_edge": {
+   "single_run": -30.5,
+   "median": -30.5,
+   "min": -33.5,
+   "max": -25.5,
+   "q05": -32.5,
+   "q95": -27.5
+  },
+  "dll_B_minus_C": {
+   "single_run": 7.970796352494773,
+   "median": 8.24148486002018,
+   "min": 7.1130764539492475,
+   "max": 9.766420669339794,
+   "q05": 7.408209803962125,
+   "q95": 9.199499791619216
+  },
+  "frac_D_BN_positive": 1.0,
+  "frac_D_BN_ge2": 1.0,
+  "frac_D_BN_time_only_positive": 1.0,
+  "frac_south_claim_holds": 0.87,
+  "frac_dll_BC_ge3": 1.0,
+  "frac_B_at_north_edge": 0.42,
+  "frac_N_at_south_edge": 0.04,
+  "frac_B_lr95_noncontiguous": 0.04
+ },
+ "wind1pct": {
+  "N": {
+   "single_run": -39.5,
+   "median": -39.5,
+   "min": -39.5,
+   "max": -39.5,
+   "q05": -39.5,
+   "q95": -39.5
+  },
+  "C": {
+   "single_run": -39.5,
+   "median": -39.5,
+   "min": -39.5,
+   "max": -36.5,
+   "q05": -39.5,
+   "q95": -37.5
+  },
+  "B": {
+   "single_run": -37.5,
+   "median": -37.5,
+   "min": -39.5,
+   "max": -34.5,
+   "q05": -39.5,
+   "q95": -35.5
+  },
+  "D_BN": {
+   "single_run": 2.0,
+   "median": 2.0,
+   "min": 0.0,
+   "max": 5.0,
+   "q05": 0.0,
+   "q95": 4.0
+  },
+  "D_BN_time_only": {
+   "single_run": 0.0,
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "q05": 0.0,
+   "q95": 0.0
+  },
+  "B_south_edge": {
+   "single_run": -39.5,
+   "median": -39.5,
+   "min": -39.5,
+   "max": -39.5,
+   "q05": -39.5,
+   "q95": -39.5
+  },
+  "dll_B_minus_C": {
+   "single_run": 8.129418928757104,
+   "median": 8.379897459428818,
+   "min": 7.754719601716971,
+   "max": 9.367473071753466,
+   "q05": 7.837642042405312,
+   "q95": 9.053179734966966
+  },
+  "frac_D_BN_positive": 0.65,
+  "frac_D_BN_ge2": 0.57,
+  "frac_D_BN_time_only_positive": 0.0,
+  "frac_south_claim_holds": 0.0,
+  "frac_dll_BC_ge3": 1.0,
+  "frac_B_at_north_edge": 0.0,
+  "frac_N_at_south_edge": 1.0,
+  "frac_B_lr95_noncontiguous": 0.0
+ },
+ "control2": {
+  "ll_joint": {
+   "mean_pct_rank": {
+    "single_run": 0.46954464813719693,
+    "median": 0.46570076877587224,
+    "min": 0.4435245416913069,
+    "max": 0.498521584861029,
+    "q05": 0.45230632761679473,
+    "q95": 0.4837670017740982
+   },
+   "perm_p": {
+    "single_run": 0.004,
+    "median": 0.004,
+    "min": 0.002,
+    "max": 0.024,
+    "q05": 0.003,
+    "q95": 0.01
+   },
+   "median_abs_err_deg": {
+    "single_run": 5.0,
+    "median": 5.0,
+    "min": 4.0,
+    "max": 6.0,
+    "q05": 5.0,
+    "q95": 6.0
+   },
+   "frac_pass_frozen_rule": 0.0
+  },
+  "ll_joint_trunc": {
+   "mean_pct_rank": {
+    "single_run": 0.2454169130691898,
+    "median": 0.25369603784742756,
+    "min": 0.23418095801301,
+    "max": 0.2684801892371378,
+    "q05": 0.24124778237729153,
+    "q95": 0.2632465996451803
+   },
+   "perm_p": {
+    "single_run": 0.0,
+    "median": 0.0,
+    "min": 0.0,
+    "max": 0.0,
+    "q05": 0.0,
+    "q95": 0.0
+   },
+   "median_abs_err_deg": {
+    "single_run": 3.0,
+    "median": 2.0,
+    "min": 2.0,
+    "max": 3.0,
+    "q05": 2.0,
+    "q95": 3.0
+   },
+   "frac_pass_frozen_rule": 1.0
+  }
+ }
+}

@@ -1,0 +1,292 @@
+{
+ "definition": "Amendment A5 (post-outcome, 2026-12-14), referee R1 finding 7: does the chain's held-out-drifter bias (control ii)\nleak into the headline shift D = B - N?\n\nHeld-out GDP drifters of control (ii) (89 that pass the arc at 20-40S and later reach a frozen coast) are turned into\npseudo-finds with a known start latitude: each drifter's real arrival (coast c, step a = travel_days // 5, counted from\nits own start) is delayed by beach residence and thinned by a synthetic effort, i.e. its find step k >= a is drawn with\nprobability proportional to exp(-(k - a) 5 d / 180 d) * E_c(k), which is exactly the generative model B assumes.\nE is indexed by steps since release, so a drifter's \"calendar\" is the debris calendar (release 2014-03-08).\nEach drifter is fitted with its own leave-one-drifter-out chain started on its own start date (as control ii), with\nN, C and B (B uses the same E). Log-likelihoods are pooled by 4-degree true-start band (as control 2b); per band we\nrecord the best N, C, B latitude and D = B - N. 200 thinning draws (rng 39 + 90).\nReference (\"chain world\"): the same drifters and chains, but the pseudo-find (coast and step) is drawn from the chain's\nown model B at the drifter's true bin, so the chain is correct by construction. D_drifter - D_chain is the part of D\nthat comes from the chain's mismatch with real drifters.\nSynthetic efforts: \"shipped\" (the real covariates) and \"awareness\" (frozen awareness step only, no media or trips).\n",
+ "ndraw": 200,
+ "bands": [
+  {
+   "band": "20-24S",
+   "n": 14,
+   "true_mean_lat": -21.5,
+   "N_on_raw_arrivals": -25.5
+  },
+  {
+   "band": "24-28S",
+   "n": 14,
+   "true_mean_lat": -25.714285714285715,
+   "N_on_raw_arrivals": -21.5
+  },
+  {
+   "band": "28-32S",
+   "n": 16,
+   "true_mean_lat": -30.0625,
+   "N_on_raw_arrivals": -25.5
+  },
+  {
+   "band": "32-36S",
+   "n": 8,
+   "true_mean_lat": -33.5,
+   "N_on_raw_arrivals": -27.5
+  },
+  {
+   "band": "36-40S",
+   "n": 37,
+   "true_mean_lat": -38.82432432432432,
+   "N_on_raw_arrivals": -30.5
+  }
+ ],
+ "effort_shipped": {
+  "drifter": {
+   "N_median": [
+    -33.5,
+    -29.5,
+    -33.5,
+    -35.5,
+    -36.5
+   ],
+   "C_median": [
+    -27.5,
+    -23.5,
+    -29.5,
+    -31.5,
+    -31.5
+   ],
+   "B_median": [
+    -23.5,
+    -21.5,
+    -26.5,
+    -27.5,
+    -28.5
+   ],
+   "D_median": [
+    8.0,
+    8.0,
+    7.0,
+    7.0,
+    8.0
+   ],
+   "D_q05": [
+    5.0,
+    4.0,
+    5.0,
+    5.0,
+    7.0
+   ],
+   "D_q95": [
+    11.0,
+    12.0,
+    8.0,
+    9.0,
+    9.0
+   ],
+   "D_mean_over_bands_median": 7.6,
+   "N_err_northward_median": [
+    -12.0,
+    -3.7857142857142847,
+    -3.4375,
+    -2.0,
+    2.324324324324323
+   ],
+   "B_err_northward_median": [
+    -2.0,
+    4.214285714285715,
+    3.5625,
+    6.0,
+    10.324324324324323
+   ]
+  },
+  "chain": {
+   "N_median": [
+    -33.0,
+    -33.5,
+    -37.5,
+    -39.5,
+    -39.5
+   ],
+   "C_median": [
+    -27.5,
+    -29.5,
+    -33.5,
+    -36.5,
+    -39.5
+   ],
+   "B_median": [
+    -21.5,
+    -25.5,
+    -30.5,
+    -33.5,
+    -39.5
+   ],
+   "D_median": [
+    10.0,
+    8.0,
+    7.0,
+    5.0,
+    0.0
+   ],
+   "D_q05": [
+    6.0,
+    5.0,
+    3.950000000000001,
+    0.0,
+    0.0
+   ],
+   "D_q95": [
+    15.0,
+    13.0,
+    10.0,
+    9.049999999999983,
+    4.0
+   ],
+   "D_mean_over_bands_median": 6.2,
+   "N_err_northward_median": [
+    -11.5,
+    -7.785714285714285,
+    -7.4375,
+    -6.0,
+    -0.6756756756756772
+   ],
+   "B_err_northward_median": [
+    0.0,
+    0.2142857142857153,
+    -0.4375,
+    0.0,
+    -0.6756756756756772
+   ]
+  },
+  "D_drifter_minus_D_chain_median": [
+   -2.0,
+   0.0,
+   0.0,
+   2.5,
+   7.0
+  ],
+  "D_drifter_minus_D_chain_mean_over_bands_median": 1.4
+ },
+ "effort_awareness": {
+  "drifter": {
+   "N_median": [
+    -33.5,
+    -29.5,
+    -33.5,
+    -35.5,
+    -35.5
+   ],
+   "C_median": [
+    -27.5,
+    -20.5,
+    -29.0,
+    -30.5,
+    -30.5
+   ],
+   "B_median": [
+    -25.5,
+    -21.5,
+    -27.5,
+    -31.5,
+    -30.5
+   ],
+   "D_median": [
+    6.0,
+    8.0,
+    5.0,
+    4.0,
+    5.0
+   ],
+   "D_q05": [
+    4.0,
+    4.0,
+    3.0,
+    2.0,
+    4.0
+   ],
+   "D_q95": [
+    8.0,
+    12.0,
+    7.0,
+    6.0,
+    6.0
+   ],
+   "D_mean_over_bands_median": 5.6,
+   "N_err_northward_median": [
+    -12.0,
+    -3.7857142857142847,
+    -3.4375,
+    -2.0,
+    3.324324324324323
+   ],
+   "B_err_northward_median": [
+    -4.0,
+    4.214285714285715,
+    2.5625,
+    2.0,
+    8.324324324324323
+   ]
+  },
+  "chain": {
+   "N_median": [
+    -31.5,
+    -33.0,
+    -34.5,
+    -36.5,
+    -39.5
+   ],
+   "C_median": [
+    -20.5,
+    -27.5,
+    -29.5,
+    -32.5,
+    -37.5
+   ],
+   "B_median": [
+    -21.5,
+    -25.5,
+    -30.0,
+    -33.5,
+    -39.5
+   ],
+   "D_median": [
+    9.0,
+    6.5,
+    5.0,
+    3.0,
+    0.0
+   ],
+   "D_q05": [
+    6.0,
+    4.0,
+    2.0,
+    0.0,
+    0.0
+   ],
+   "D_q95": [
+    13.0,
+    11.0,
+    8.0,
+    7.0,
+    3.0
+   ],
+   "D_mean_over_bands_median": 4.8,
+   "N_err_northward_median": [
+    -10.0,
+    -7.285714285714285,
+    -4.4375,
+    -3.0,
+    -0.6756756756756772
+   ],
+   "B_err_northward_median": [
+    0.0,
+    0.2142857142857153,
+    0.0625,
+    0.0,
+    -0.6756756756756772
+   ]
+  },
+  "D_drifter_minus_D_chain_median": [
+   -2.0,
+   1.0,
+   1.0,
+   1.0,
+   4.0
+  ],
+  "D_drifter_minus_D_chain_mean_over_bands_median": 0.6
+ }
+}

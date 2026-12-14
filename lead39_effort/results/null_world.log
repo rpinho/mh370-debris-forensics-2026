@@ -1,0 +1,34 @@
+truth_C__fit_shipped             true 29.5S: D med +9 [5-95% +7,+11] P(D>=16) 0.000 | B-C med -9.74 q95 -3.13 P(>=7.97) 0.000 P(>=3) 0.000 || pooled 20 bins: D med +7 q95 +10 P(D>=obs) 0.000 B-C q95 -3.81 P(>=obs) 0.000
+truth_C__fit_circular            true 29.5S: D med +6 [5-95% +2,+10] P(D>=16) 0.000 | B-C med -1.62 q95 +4.73 P(>=7.97) 0.002 P(>=3) 0.124 || pooled 20 bins: D med +5 q95 +9 P(D>=obs) 0.000 B-C q95 +4.32 P(>=obs) 0.002
+truth_aw2016__fit_shipped        true 29.5S: D med +9 [5-95% +5,+11] P(D>=16) 0.008 | B-C med -9.61 q95 -4.25 P(>=7.97) 0.000 P(>=3) 0.000 || pooled 20 bins: D med +8 q95 +12 P(D>=obs) 0.008 B-C q95 -3.26 P(>=obs) 0.000
+truth_aw2016__fit_circular       true 29.5S: D med +8 [5-95% +4,+13] P(D>=16) 0.014 | B-C med +1.15 q95 +7.44 P(>=7.97) 0.032 P(>=3) 0.356 || pooled 20 bins: D med +7 q95 +13 P(D>=obs) 0.013 B-C q95 +7.05 P(>=obs) 0.030
+truth_aw2015__fit_shipped        true 29.5S: D med +8 [5-95% +6,+10] P(D>=16) 0.000 | B-C med -9.39 q95 -2.64 P(>=7.97) 0.000 P(>=3) 0.000 || pooled 20 bins: D med +6 q95 +10 P(D>=obs) 0.000 B-C q95 -4.31 P(>=obs) 0.000
+truth_aw2015__fit_circular       true 29.5S: D med +6 [5-95% +1,+9] P(D>=16) 0.000 | B-C med -1.95 q95 +4.58 P(>=7.97) 0.004 P(>=3) 0.112 || pooled 20 bins: D med +4 q95 +9 P(D>=obs) 0.000 B-C q95 +4.35 P(>=obs) 0.003
+drifter seed 0: observed D +17 B-C +8.22 | null C/shipped D med +9 q95 +12 P(D>=obs) 0.000 | null C/circular D med +7 q95 +11 P(D>=obs) 0.000 B-C q95 +5.54 P(B-C>=obs) 0.004
+drifter seed 1: observed D +18 B-C +7.17 | null C/shipped D med +8 q95 +10 P(D>=obs) 0.004 | null C/circular D med +5 q95 +9 P(D>=obs) 0.000 B-C q95 +4.50 P(B-C>=obs) 0.008
+drifter seed 2: observed D +14 B-C +7.61 | null C/shipped D med +9 q95 +11 P(D>=obs) 0.002 | null C/circular D med +6 q95 +10 P(D>=obs) 0.004 B-C q95 +3.93 P(B-C>=obs) 0.002
+drifter seed 3: observed D +16 B-C +8.21 | null C/shipped D med +9 q95 +12 P(D>=obs) 0.000 | null C/circular D med +6 q95 +11 P(D>=obs) 0.002 B-C q95 +3.93 P(B-C>=obs) 0.000
+drifter seed 4: observed D +16 B-C +9.19 | null C/shipped D med +9 q95 +16 P(D>=obs) 0.054 | null C/circular D med +5 q95 +12 P(D>=obs) 0.016 B-C q95 +4.16 P(B-C>=obs) 0.000
+circular recipe on real finds: {"D": {"mean": 12.62, "median": 15.0, "q05": 8.0, "q95": 16.0, "q99": 16.0, "max": 16.0, "min": 8.0}, "dll_BC": {"mean": 9.19891208141466, "median": 9.447290917226184, "q05": 2.8752983970665813, "q95": 14.884176736940526, "q99": 16.919514388881666, "max": 18.764160161161897, "min": -0.6631940921162993}}
+
+per true bin, truth C, fit shipped / fit circular: median D, P(D>=obs), q95 B-C, P(B-C>=obs)
+20.5S  shipped D +5 P 0.000 BCq95 -2.42 P 0.000 | circular D +4 P 0.000 BCq95 +4.03 P 0.002
+21.5S  shipped D +4 P 0.000 BCq95 -3.80 P 0.000 | circular D +3 P 0.000 BCq95 +4.22 P 0.002
+22.5S  shipped D +4 P 0.000 BCq95 -3.69 P 0.000 | circular D +3 P 0.000 BCq95 +3.77 P 0.002
+23.5S  shipped D +4 P 0.000 BCq95 -4.82 P 0.000 | circular D +3 P 0.000 BCq95 +4.40 P 0.002
+24.5S  shipped D +4 P 0.000 BCq95 -2.84 P 0.000 | circular D +4 P 0.000 BCq95 +3.07 P 0.004
+25.5S  shipped D +6 P 0.000 BCq95 -2.35 P 0.000 | circular D +4 P 0.000 BCq95 +4.40 P 0.000
+26.5S  shipped D +8 P 0.000 BCq95 -2.75 P 0.000 | circular D +5 P 0.000 BCq95 +3.76 P 0.000
+27.5S  shipped D +8 P 0.000 BCq95 -2.02 P 0.000 | circular D +6 P 0.000 BCq95 +4.20 P 0.000
+28.5S  shipped D +9 P 0.002 BCq95 -2.85 P 0.000 | circular D +6 P 0.002 BCq95 +4.31 P 0.004
+29.5S  shipped D +9 P 0.000 BCq95 -3.13 P 0.000 | circular D +6 P 0.000 BCq95 +4.73 P 0.002
+30.5S  shipped D +9 P 0.000 BCq95 -3.61 P 0.000 | circular D +6 P 0.000 BCq95 +4.29 P 0.004
+31.5S  shipped D +9 P 0.000 BCq95 -3.35 P 0.000 | circular D +6 P 0.000 BCq95 +4.61 P 0.000
+32.5S  shipped D +8 P 0.000 BCq95 -3.73 P 0.000 | circular D +6 P 0.000 BCq95 +4.76 P 0.004
+33.5S  shipped D +7 P 0.000 BCq95 -4.82 P 0.000 | circular D +5 P 0.000 BCq95 +4.37 P 0.002
+34.5S  shipped D +7 P 0.000 BCq95 -5.50 P 0.000 | circular D +5 P 0.000 BCq95 +4.21 P 0.002
+35.5S  shipped D +7 P 0.000 BCq95 -6.09 P 0.000 | circular D +5 P 0.000 BCq95 +4.71 P 0.004
+36.5S  shipped D +5 P 0.000 BCq95 -7.14 P 0.000 | circular D +5 P 0.000 BCq95 +4.21 P 0.002
+37.5S  shipped D +5 P 0.000 BCq95 -7.25 P 0.000 | circular D +5 P 0.000 BCq95 +4.67 P 0.008
+38.5S  shipped D +5 P 0.002 BCq95 -6.67 P 0.000 | circular D +4 P 0.000 BCq95 +4.24 P 0.004
+39.5S  shipped D +4 P 0.000 BCq95 -7.45 P 0.000 | circular D +4 P 0.000 BCq95 +4.55 P 0.000

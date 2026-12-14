@@ -1,0 +1,584 @@
+{
+ "rule": "find-derived = date set by a debris find (the find, its report, examination, confirmation or ruling-out, a hand-over of found items, or a search/trip launched in response to finds or bracketing them); independent = date set by anything else (disappearance, search phases, anniversaries, official reports, drift-study releases)",
+ "shared_sha256": {
+  "media_events.csv": "85754721023c6d7e0be868e5db59f64b2b3ff878df44c41cd42d0e5c677cd81e",
+  "gibson_trips.csv": "9e8023b6b8d4ff30f7263ceed5ac5626dab936b39cd37c9d96556643b66a67f6",
+  "debris_finds.csv": "6192abc356bf3452e36a3ff4e7892be550ce860108d18c5ce01c90db20bf1ec0"
+ },
+ "classification_counts": {
+  "media_rows": 49,
+  "media_find_derived": 29,
+  "media_independent": 20,
+  "media_borderline": 4,
+  "trip_rows": 15,
+  "trips_find_derived": 9,
+  "trips_independent": 6,
+  "trips_independent_on_frozen_coasts": 1
+ },
+ "ablation": {
+  "primary": {
+   "full (shipped)": {
+    "N": -36.5,
+    "C": -29.5,
+    "B": -20.5,
+    "B_lr95": [
+     -30.5,
+     -20.5
+    ],
+    "dll_BC": 7.97,
+    "D": 16.0,
+    "D_residence_C_minus_N": 7.0,
+    "D_effort_B_minus_C": 9.0,
+    "maxll_B": -142.6,
+    "maxll_C": -150.57,
+    "maxll_N": -152.29,
+    "null_p95_dll_BC": -1.45,
+    "effort_term_passes_frozen_rule": true
+   },
+   "all media, no trips": {
+    "N": -36.5,
+    "C": -29.5,
+    "B": -27.5,
+    "B_lr95": [
+     -33.5,
+     -20.5
+    ],
+    "dll_BC": 5.27,
+    "D": 9.0,
+    "D_residence_C_minus_N": 7.0,
+    "D_effort_B_minus_C": 2.0,
+    "maxll_B": -145.3,
+    "maxll_C": -150.57,
+    "maxll_N": -152.29,
+    "null_p95_dll_BC": 0.45,
+    "effort_term_passes_frozen_rule": true
+   },
+   "trips only, no media": {
+    "N": -36.5,
+    "C": -29.5,
+    "B": -21.5,
+    "B_lr95": [
+     -27.5,
+     -20.5
+    ],
+    "dll_BC": 0.31,
+    "D": 15.0,
+    "D_residence_C_minus_N": 7.0,
+    "D_effort_B_minus_C": 8.0,
+    "maxll_B": -150.27,
+    "maxll_C": -150.57,
+    "maxll_N": -152.29,
+    "null_p95_dll_BC": -7.93,
+    "effort_term_passes_frozen_rule": false
+   },
+   "non-find media only, no trips": {
+    "N": -36.5,
+    "C": -29.5,
+    "B": -28.5,
+    "B_lr95": [
+     -32.5,
+     -20.5
+    ],
+    "dll_BC": -2.97,
+    "D": 8.0,
+    "D_residence_C_minus_N": 7.0,
+    "D_effort_B_minus_C": 1.0,
+    "maxll_B": -153.54,
+    "maxll_C": -150.57,
+    "maxll_N": -152.29,
+    "null_p95_dll_BC": 1.12,
+    "effort_term_passes_frozen_rule": false
+   },
+   "non-find media + non-find trips": {
+    "N": -36.5,
+    "C": -29.5,
+    "B": -29.5,
+    "B_lr95": [
+     -35.5,
+     -27.5
+    ],
+    "dll_BC": -4.84,
+    "D": 7.0,
+    "D_residence_C_minus_N": 7.0,
+    "D_effort_B_minus_C": 0.0,
+    "maxll_B": -155.42,
+    "maxll_C": -150.57,
+    "maxll_N": -152.29,
+    "null_p95_dll_BC": -0.23,
+    "effort_term_passes_frozen_rule": false
+   },
+   "non-find media + non-find trips, borderline rows dropped": {
+    "N": -36.5,
+    "C": -29.5,
+    "B": -28.5,
+    "B_lr95": [
+     -33.5,
+     -25.5
+    ],
+    "dll_BC": -2.59,
+    "D": 8.0,
+    "D_residence_C_minus_N": 7.0,
+    "D_effort_B_minus_C": 1.0,
+    "maxll_B": -153.17,
+    "maxll_C": -150.57,
+    "maxll_N": -152.29,
+    "null_p95_dll_BC": 0.91,
+    "effort_term_passes_frozen_rule": false
+   },
+   "awareness step only (2015-07-29)": {
+    "N": -36.5,
+    "C": -29.5,
+    "B": -29.5,
+    "B_lr95": [
+     -35.5,
+     -25.5
+    ],
+    "dll_BC": -2.21,
+    "D": 7.0,
+    "D_residence_C_minus_N": 7.0,
+    "D_effort_B_minus_C": 0.0,
+    "maxll_B": -152.78,
+    "maxll_C": -150.57,
+    "maxll_N": -152.29,
+    "null_p95_dll_BC": 1.63,
+    "effort_term_passes_frozen_rule": false
+   },
+   "awareness step only, moved to 2016-02-01": {
+    "N": -36.5,
+    "C": -29.5,
+    "B": -21.5,
+    "B_lr95": [
+     -27.5,
+     -20.5
+    ],
+    "dll_BC": 7.96,
+    "D": 15.0,
+    "D_residence_C_minus_N": 7.0,
+    "D_effort_B_minus_C": 8.0,
+    "maxll_B": -142.61,
+    "maxll_C": -150.57,
+    "maxll_N": -152.29,
+    "null_p95_dll_BC": -2.71,
+    "effort_term_passes_frozen_rule": true
+   },
+   "full covariates, awareness step moved to 2016-02-01": {
+    "N": -36.5,
+    "C": -29.5,
+    "B": -20.5,
+    "B_lr95": [
+     -29.5,
+     -20.5
+    ],
+    "dll_BC": 9.39,
+    "D": 16.0,
+    "D_residence_C_minus_N": 7.0,
+    "D_effort_B_minus_C": 9.0,
+    "maxll_B": -141.18,
+    "maxll_C": -150.57,
+    "maxll_N": -152.29,
+    "null_p95_dll_BC": -1.79,
+    "effort_term_passes_frozen_rule": true
+   },
+   "find-derived media + find-derived trips only": {
+    "N": -36.5,
+    "C": -29.5,
+    "B": -22.5,
+    "B_lr95": [
+     -28.5,
+     -20.5
+    ],
+    "dll_BC": 8.37,
+    "D": 14.0,
+    "D_residence_C_minus_N": 7.0,
+    "D_effort_B_minus_C": 7.0,
+    "maxll_B": -142.2,
+    "maxll_C": -150.57,
+    "maxll_N": -152.29,
+    "null_p95_dll_BC": -2.29,
+    "effort_term_passes_frozen_rule": true
+   }
+  },
+  "wind1pct": {
+   "full (shipped)": {
+    "N": -39.5,
+    "C": -39.5,
+    "B": -37.5,
+    "B_lr95": [
+     -39.5,
+     -31.5
+    ],
+    "dll_BC": 8.13,
+    "D": 2.0,
+    "D_residence_C_minus_N": 0.0,
+    "D_effort_B_minus_C": 2.0,
+    "maxll_B": -139.34,
+    "maxll_C": -147.47,
+    "maxll_N": -155.68,
+    "null_p95_dll_BC": -0.04,
+    "effort_term_passes_frozen_rule": true
+   },
+   "all media, no trips": {
+    "N": -39.5,
+    "C": -39.5,
+    "B": -37.5,
+    "B_lr95": [
+     -39.5,
+     -32.5
+    ],
+    "dll_BC": 3.47,
+    "D": 2.0,
+    "D_residence_C_minus_N": 0.0,
+    "D_effort_B_minus_C": 2.0,
+    "maxll_B": -144.0,
+    "maxll_C": -147.47,
+    "maxll_N": -155.68,
+    "null_p95_dll_BC": 1.12,
+    "effort_term_passes_frozen_rule": true
+   },
+   "trips only, no media": {
+    "N": -39.5,
+    "C": -39.5,
+    "B": -38.5,
+    "B_lr95": [
+     -39.5,
+     -32.5
+    ],
+    "dll_BC": 1.29,
+    "D": 1.0,
+    "D_residence_C_minus_N": 0.0,
+    "D_effort_B_minus_C": 1.0,
+    "maxll_B": -146.17,
+    "maxll_C": -147.47,
+    "maxll_N": -155.68,
+    "null_p95_dll_BC": -4.8,
+    "effort_term_passes_frozen_rule": false
+   },
+   "non-find media only, no trips": {
+    "N": -39.5,
+    "C": -39.5,
+    "B": -39.5,
+    "B_lr95": [
+     -39.5,
+     -34.5
+    ],
+    "dll_BC": -2.93,
+    "D": 0.0,
+    "D_residence_C_minus_N": 0.0,
+    "D_effort_B_minus_C": 0.0,
+    "maxll_B": -150.4,
+    "maxll_C": -147.47,
+    "maxll_N": -155.68,
+    "null_p95_dll_BC": 1.17,
+    "effort_term_passes_frozen_rule": false
+   },
+   "non-find media + non-find trips": {
+    "N": -39.5,
+    "C": -39.5,
+    "B": -39.5,
+    "B_lr95": [
+     -39.5,
+     -36.5
+    ],
+    "dll_BC": -3.89,
+    "D": 0.0,
+    "D_residence_C_minus_N": 0.0,
+    "D_effort_B_minus_C": 0.0,
+    "maxll_B": -151.36,
+    "maxll_C": -147.47,
+    "maxll_N": -155.68,
+    "null_p95_dll_BC": -0.31,
+    "effort_term_passes_frozen_rule": false
+   },
+   "non-find media + non-find trips, borderline rows dropped": {
+    "N": -39.5,
+    "C": -39.5,
+    "B": -39.5,
+    "B_lr95": [
+     -39.5,
+     -34.5
+    ],
+    "dll_BC": -2.88,
+    "D": 0.0,
+    "D_residence_C_minus_N": 0.0,
+    "D_effort_B_minus_C": 0.0,
+    "maxll_B": -150.35,
+    "maxll_C": -147.47,
+    "maxll_N": -155.68,
+    "null_p95_dll_BC": 1.05,
+    "effort_term_passes_frozen_rule": false
+   },
+   "awareness step only (2015-07-29)": {
+    "N": -39.5,
+    "C": -39.5,
+    "B": -39.5,
+    "B_lr95": [
+     -39.5,
+     -34.5
+    ],
+    "dll_BC": -3.69,
+    "D": 0.0,
+    "D_residence_C_minus_N": 0.0,
+    "D_effort_B_minus_C": 0.0,
+    "maxll_B": -151.16,
+    "maxll_C": -147.47,
+    "maxll_N": -155.68,
+    "null_p95_dll_BC": 1.4,
+    "effort_term_passes_frozen_rule": false
+   },
+   "awareness step only, moved to 2016-02-01": {
+    "N": -39.5,
+    "C": -39.5,
+    "B": -32.5,
+    "B_lr95": [
+     -38.5,
+     -28.5
+    ],
+    "dll_BC": 6.14,
+    "D": 7.0,
+    "D_residence_C_minus_N": 0.0,
+    "D_effort_B_minus_C": 7.0,
+    "maxll_B": -141.33,
+    "maxll_C": -147.47,
+    "maxll_N": -155.68,
+    "null_p95_dll_BC": -3.05,
+    "effort_term_passes_frozen_rule": true
+   },
+   "full covariates, awareness step moved to 2016-02-01": {
+    "N": -39.5,
+    "C": -39.5,
+    "B": -36.5,
+    "B_lr95": [
+     -39.5,
+     -31.5
+    ],
+    "dll_BC": 9.18,
+    "D": 3.0,
+    "D_residence_C_minus_N": 0.0,
+    "D_effort_B_minus_C": 3.0,
+    "maxll_B": -138.29,
+    "maxll_C": -147.47,
+    "maxll_N": -155.68,
+    "null_p95_dll_BC": -0.53,
+    "effort_term_passes_frozen_rule": true
+   },
+   "find-derived media + find-derived trips only": {
+    "N": -39.5,
+    "C": -39.5,
+    "B": -35.5,
+    "B_lr95": [
+     -39.5,
+     -30.5
+    ],
+    "dll_BC": 7.53,
+    "D": 4.0,
+    "D_residence_C_minus_N": 0.0,
+    "D_effort_B_minus_C": 4.0,
+    "maxll_B": -139.93,
+    "maxll_C": -147.47,
+    "maxll_N": -155.68,
+    "null_p95_dll_BC": -0.37,
+    "effort_term_passes_frozen_rule": true
+   }
+  }
+ },
+ "D04_onshore": {
+  "primary": {
+   "find_date": {
+    "N": -36.5,
+    "C": -29.5,
+    "B": -20.5,
+    "B_lr95": [
+     -30.5,
+     -20.5
+    ],
+    "dll_BC": 7.97,
+    "D": 16.0,
+    "D_residence_C_minus_N": 7.0,
+    "D_effort_B_minus_C": 9.0,
+    "maxll_B": -142.6,
+    "maxll_C": -150.57,
+    "maxll_N": -152.29
+   },
+   "onshore": {
+    "N": -36.5,
+    "C": -28.5,
+    "B": -20.5,
+    "B_lr95": [
+     -30.5,
+     -20.5
+    ],
+    "dll_BC": 6.86,
+    "D": 16.0,
+    "D_residence_C_minus_N": 8.0,
+    "D_effort_B_minus_C": 8.0,
+    "maxll_B": -144.27,
+    "maxll_C": -151.13,
+    "maxll_N": -152.99
+   },
+   "bootstrap_find_date": {
+    "median": 12.0,
+    "ci90": [
+     9.0,
+     18.0
+    ],
+    "ci95": [
+     8.0,
+     18.0
+    ]
+   },
+   "bootstrap_onshore": {
+    "median": 12.0,
+    "ci90": [
+     9.0,
+     18.0
+    ],
+    "ci95": [
+     8.0,
+     18.0
+    ]
+   }
+  },
+  "wind1pct": {
+   "find_date": {
+    "N": -39.5,
+    "C": -39.5,
+    "B": -37.5,
+    "B_lr95": [
+     -39.5,
+     -31.5
+    ],
+    "dll_BC": 8.13,
+    "D": 2.0,
+    "D_residence_C_minus_N": 0.0,
+    "D_effort_B_minus_C": 2.0,
+    "maxll_B": -139.34,
+    "maxll_C": -147.47,
+    "maxll_N": -155.68
+   },
+   "onshore": {
+    "N": -39.5,
+    "C": -39.5,
+    "B": -37.5,
+    "B_lr95": [
+     -39.5,
+     -31.5
+    ],
+    "dll_BC": 6.79,
+    "D": 2.0,
+    "D_residence_C_minus_N": 0.0,
+    "D_effort_B_minus_C": 2.0,
+    "maxll_B": -141.28,
+    "maxll_C": -148.07,
+    "maxll_N": -155.79
+   },
+   "bootstrap_find_date": {
+    "median": 2.0,
+    "ci90": [
+     0.0,
+     7.0
+    ],
+    "ci95": [
+     0.0,
+     7.0
+    ]
+   },
+   "bootstrap_onshore": {
+    "median": 3.0,
+    "ci90": [
+     0.0,
+     7.0
+    ],
+    "ci95": [
+     0.0,
+     7.0
+    ]
+   }
+  },
+  "primary_non_find_media_trips": {
+   "find_date": {
+    "N": -36.5,
+    "C": -29.5,
+    "B": -29.5,
+    "B_lr95": [
+     -35.5,
+     -27.5
+    ],
+    "dll_BC": -4.84,
+    "D": 7.0,
+    "D_residence_C_minus_N": 7.0,
+    "D_effort_B_minus_C": 0.0,
+    "maxll_B": -155.42,
+    "maxll_C": -150.57,
+    "maxll_N": -152.29
+   },
+   "onshore": {
+    "N": -36.5,
+    "C": -28.5,
+    "B": -28.5,
+    "B_lr95": [
+     -34.5,
+     -27.5
+    ],
+    "dll_BC": -5.41,
+    "D": 8.0,
+    "D_residence_C_minus_N": 8.0,
+    "D_effort_B_minus_C": 0.0,
+    "maxll_B": -156.54,
+    "maxll_C": -151.13,
+    "maxll_N": -152.99
+   }
+  }
+ },
+ "seeds_decomposition": {
+  "primary": {
+   "n_seeds": 100,
+   "D": {
+    "median": 15.0,
+    "min": 8.0,
+    "max": 18.0,
+    "q05": 10.0,
+    "q95": 18.0
+   },
+   "residence_C_minus_N": {
+    "median": 8.0,
+    "min": 5.0,
+    "max": 11.0,
+    "q05": 6.0,
+    "q95": 10.0
+   },
+   "effort_B_minus_C": {
+    "median": 7.0,
+    "min": 1.0,
+    "max": 12.0,
+    "q05": 2.0,
+    "q95": 10.0
+   },
+   "frac_residence_share_ge_half": 0.77
+  },
+  "wind1pct": {
+   "n_seeds": 100,
+   "D": {
+    "median": 2.0,
+    "min": 0.0,
+    "max": 5.0,
+    "q05": 0.0,
+    "q95": 4.0
+   },
+   "residence_C_minus_N": {
+    "median": 0.0,
+    "min": 0.0,
+    "max": 3.0,
+    "q05": 0.0,
+    "q95": 2.0
+   },
+   "effort_B_minus_C": {
+    "median": 2.0,
+    "min": 0.0,
+    "max": 5.0,
+    "q05": 0.0,
+    "q95": 3.049999999999997
+   },
+   "frac_residence_share_ge_half": 0.43
+  }
+ }
+}

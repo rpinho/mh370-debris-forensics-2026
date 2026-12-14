@@ -1,0 +1,91 @@
+./ne/ne_50m_land.README.html: OK
+./ne/ne_50m_land.VERSION.txt: OK
+./ne/ne_50m_land.cpg: OK
+./ne/ne_50m_land.dbf: OK
+./ne/ne_50m_land.prj: OK
+./ne/ne_50m_land.shp: OK
+./ne/ne_50m_land.shx: OK
+./ne/ne_50m_land.zip: OK
+./papers/arxiv1811.09315.pdf: OK
+./papers/arxiv1811.09315.txt: OK
+./papers/ashton2015_table3_ecef_krpr.txt: OK
+./papers/imzilen2019_drifters.pdf: OK
+./papers/imzilen2019_drifters.txt: OK
+./papers/imzilen2021_beach.pdf: OK
+./papers/imzilen2021_beach.txt: OK
+./papers/imzilen2023_sim.pdf: OK
+./papers/imzilen2023_sim.txt: OK
+./papers/inmarsat_log_p41_cfinch.txt: OK
+./papers/maufroy2015.xml: OK
+subsat 0.535 64.464 range 37861.9 km
+ -20.0  104.48   2658.8 nmi
+ -22.0  103.53   2659.2 nmi
+ -24.0  102.44   2659.5 nmi
+ -26.0  101.19   2659.9 nmi
+ -28.0   99.77   2660.4 nmi
+ -30.0   98.13   2660.8 nmi
+ -32.0   96.24   2661.2 nmi
+ -34.0   94.02   2661.7 nmi
+ -36.0   91.39   2662.2 nmi
+ -38.0   88.18   2662.7 nmi
+ -40.0   84.07   2663.2 nmi
+PASS test_rows
+PASS test_fp_analytic
+PASS test_cdf_monotone
+PASS test_arc
+PASS test_window
+PASS test_horizon_guard
+PASS test_cell_roundtrip
+half-B fraction reaching WIO coast <=900 d by planted lat: {'U': [0.769, 0.733, 0.859, 0.851, 0.847, 0.82, 0.788, 0.763, 0.735, 0.684, 0.68, 0.624, 0.593, 0.573, 0.56, 0.527, 0.489, 0.458, 0.441, 0.395, 0.355], 'D': [0.004, 0.004, 0.003, 0.003, 0.004, 0.002, 0.002, 0.001, 0.0, 0.001, 0.0, 0.001, 0.0, 0.001, 0.0, 0.0, 0.0, 0.001, 0.0, 0.0, 0.0]}
+.venv/lib/python3.12/site-packages/numpy/lib/_nanfunctions_impl.py:1215: RuntimeWarning: All-NaN slice encountered
+  return fnb._ureduce(a, func=_nanmedian, keepdims=keepdims,
+lead38_fads/src/controls.py:151: RuntimeWarning: Mean of empty slice
+  'bias_by_lat': np.nanmean(err, 1).tolist(),
+10 {"genU_infU": [2.0, 0.8469047619047619], "genD_infD": [7.5, 0.047619047619047616], "genU_infD": [10.0, 0.047857142857142855], "genD_infU": [8.0, 0.09238095238095238], "null_mixture_U": [40.08500143566614, 0.268], "null_mixture_D": [39.47854596335621, 0.4777327935222672]}
+20 {"genU_infU": [2.0, 0.7202380952380952], "genD_infD": [7.5, 0.047619047619047616], "genU_infD": [10.0, 0.047619047619047616], "genD_infU": [8.0, 0.07266666666666667], "null_mixture_U": [70.71574168406175, 0.307], "null_mixture_D": [72.89537872741586, 0.6431372549019608]}
+30 {"genU_infU": [2.0, 0.6343809523809524], "genD_infD": [7.5, 0.047619047619047616], "genU_infD": [10.0, 0.047619047619047616], "genD_infU": [8.0, 0.053285714285714283], "null_mixture_U": [98.38769229243805, 0.347], "null_mixture_D": [105.27014812803621, 0.6394293125810635]}
+D R/M P<=508d [0. 0. 0. 0. 0. 0.] M/T P<=730d [0.001 0.    0.    0.    0.    0.   ]
+U R/M P<=508d [0.049 0.07  0.055 0.03  0.009 0.001] M/T P<=730d [0.521 0.459 0.312 0.196 0.099 0.047]
+U+1% R/M P<=508d [0.008 0.032 0.081 0.09  0.055 0.015] M/T P<=730d [0.395 0.534 0.546 0.478 0.387 0.273]
+U+2% R/M P<=508d [0.001 0.01  0.067 0.109 0.094 0.03 ] M/T P<=730d [0.166 0.377 0.547 0.569 0.518 0.287]
+mix_w0.25 R/M P<=508d [0.005 0.002 0.001 0.    0.    0.   ] M/T P<=730d [0.03  0.013 0.004 0.001 0.    0.   ]
+mix_w0.5 R/M P<=508d [0.033 0.021 0.007 0.002 0.001 0.   ] M/T P<=730d [0.18  0.104 0.044 0.018 0.006 0.001]
+mix_w0.75 R/M P<=508d [0.061 0.058 0.03  0.011 0.003 0.   ] M/T P<=730d [0.394 0.286 0.157 0.082 0.032 0.01 ]
+D_seasonal R/M P<=508d [0. 0. 0. 0. 0. 0.] M/T P<=730d [0.001 0.    0.    0.    0.    0.   ]
+U_seasonal R/M P<=508d [0.067 0.088 0.067 0.034 0.008 0.001] M/T P<=730d [0.462 0.401 0.273 0.194 0.115 0.06 ]
+drogued_at_start {'n_starts': 170, 'n_drifters': 91, 'n_tracked_>=508d': 59, 'n_reach_WIO_coast': 37, 'n_reach_RM': 4, 'n_reach_MT': 14} [293, 298, 325, 328, 331, 343, 348, 382, 388, 398, 405, 414, 431, 448, 461]
+undrogued_at_start {'n_starts': 489, 'n_drifters': 252, 'n_tracked_>=508d': 112, 'n_reach_WIO_coast': 165, 'n_reach_RM': 19, 'n_reach_MT': 63} [186, 188, 195, 198, 198, 199, 203, 204, 205, 207, 209, 212, 215, 220, 222]
+drogued_at_start_MarApr {'n_starts': 24, 'n_drifters': 23, 'n_tracked_>=508d': 13, 'n_reach_WIO_coast': 6, 'n_reach_RM': 0, 'n_reach_MT': 3} [325, 461, 511, 518, 862, 867]
+undrogued_at_start_MarApr {'n_starts': 84, 'n_drifters': 83, 'n_tracked_>=508d': 15, 'n_reach_WIO_coast': 24, 'n_reach_RM': 3, 'n_reach_MT': 9} [188, 199, 204, 220, 242, 258, 264, 294, 303, 332, 335, 348, 460, 460, 465]
+all_lat_-20_-25 {'n_starts': 126, 'n_drifters': 98, 'n_tracked_>=508d': 16, 'n_reach_WIO_coast': 40, 'n_reach_RM': 4, 'n_reach_MT': 18} [186, 188, 195, 198, 198, 199, 205, 207, 215, 220, 222, 230, 232, 233, 240]
+all_lat_-25_-30 {'n_starts': 169, 'n_drifters': 129, 'n_tracked_>=508d': 30, 'n_reach_WIO_coast': 57, 'n_reach_RM': 3, 'n_reach_MT': 25} [203, 204, 209, 212, 223, 224, 236, 237, 247, 250, 255, 258, 258, 262, 267]
+all_lat_-30_-35 {'n_starts': 182, 'n_drifters': 116, 'n_tracked_>=508d': 54, 'n_reach_WIO_coast': 51, 'n_reach_RM': 11, 'n_reach_MT': 19} [247, 264, 272, 303, 322, 332, 348, 361, 363, 373, 395, 398, 405, 411, 426]
+all_lat_-35_-40 {'n_starts': 182, 'n_drifters': 124, 'n_tracked_>=508d': 71, 'n_reach_WIO_coast': 54, 'n_reach_RM': 5, 'n_reach_MT': 15} [366, 400, 402, 423, 460, 464, 465, 465, 467, 477, 483, 484, 503, 516, 519]
+half-B fraction reaching WIO coast <=900 d by planted lat: {'U': [0.769, 0.733, 0.859, 0.851, 0.847, 0.82, 0.788, 0.763, 0.735, 0.684, 0.68, 0.624, 0.593, 0.573, 0.56, 0.527, 0.489, 0.458, 0.441, 0.395, 0.355], 'D': [0.004, 0.004, 0.003, 0.003, 0.004, 0.002, 0.002, 0.001, 0.0, 0.001, 0.0, 0.001, 0.0, 0.001, 0.0, 0.0, 0.0, 0.001, 0.0, 0.0, 0.0]}
+.venv/lib/python3.12/site-packages/numpy/lib/_nanfunctions_impl.py:1215: RuntimeWarning: All-NaN slice encountered
+  return fnb._ureduce(a, func=_nanmedian, keepdims=keepdims,
+lead38_fads/src/controls.py:151: RuntimeWarning: Mean of empty slice
+  'bias_by_lat': np.nanmean(err, 1).tolist(),
+18 {"genU_infU": [2.0, 0.7457619047619047], "genD_infD": [7.5, 0.047619047619047616], "genU_infD": [10.0, 0.047619047619047616], "genD_infU": [8.0, 0.076], "null_mixture_U": [63.98173575784973, 0.321], "null_mixture_D": [66.05842133700892, 0.5966494845360825]}
+strict D best -20.0 support (-20.0, -20.0) R 70.96 | cum best -20.0 (-20.0, -20.0)
+strict U best -31.0 support (-28.0, -34.0) R 20.39 | cum best -23.0 (-22.0, -26.0)
+strict U+1% best -37.0 support (-35.0, -38.0) R 61.64 | cum best -29.0 (-27.0, -34.0)
+strict U+2% best -37.0 support (-36.0, -37.0) R 70.89 | cum best -33.0 (-31.0, -35.0)
+strict mix_w0.25 best -20.0 support (-20.0, -20.0) R 82.64 | cum best -20.0 (-20.0, -20.0)
+strict mix_w0.5 best -20.0 support (-20.0, -22.0) R 64.19 | cum best -20.0 (-20.0, -21.0)
+strict mix_w0.75 best -26.0 support (-22.0, -29.0) R 33.93 | cum best -20.0 (-20.0, -23.0)
+Traceback (most recent call last):
+  File "lead38_fads/src/score.py", line 74, in <module>
+    main()
+  File "lead38_fads/src/score.py", line 59, in main
+    ll, llc, per = score(P, starts, coastal, d)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "lead38_fads/src/score.py", line 38, in score
+    ll = sum(np.log(np.maximum(C.EPS, C.window_prob(F, t))) for F, t in bank)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "lead38_fads/src/score.py", line 38, in <genexpr>
+    ll = sum(np.log(np.maximum(C.EPS, C.window_prob(F, t))) for F, t in bank)
+                                      ^^^^^^^^^^^^^^^^^^^
+  File "lead38_fads/src/controls.py", line 59, in window_prob
+    raise ValueError(f'find at {tday} d is beyond the CDF horizon {M.DT_DAYS * F.shape[1]} d')
+ValueError: find at 1621.0 d is beyond the CDF horizon 1300 d

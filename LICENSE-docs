@@ -1,0 +1,3 @@
+Text, figures and tables in this repository (the .md files, figures/, results/, and the curated CSV tables in shared/) are licensed under Creative Commons Attribution 4.0 International (CC BY 4.0): https://creativecommons.org/licenses/by/4.0/
+Code (src/, tests/, run_all.sh and the fetch scripts) is under the MIT License (LICENSE).
+Third-party data in data/ and in the data_raw/ folders keep their own terms: NOAA GDP, NOAA CoastWatch ASCAT and NOAA PSL NCEP/NCAR data are public domain in the United States; Natural Earth is public domain. See data/PROVENANCE.md and SOURCES.md.

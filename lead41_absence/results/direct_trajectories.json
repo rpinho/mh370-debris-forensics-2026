@@ -1,0 +1,160 @@
+{
+ "38-40S": {
+  "n_drifters": 84,
+  "groundings": {
+   "MDG": 8,
+   "REU": 1,
+   "WA": 1,
+   "MUS": 1,
+   "OTH": 1,
+   "SOM": 2,
+   "KEN": 4,
+   "MOZ": 1,
+   "TZA": 2
+  },
+  "WA": 1,
+  "west": 13,
+  "north_absent": 2
+ },
+ "36-38S": {
+  "n_drifters": 78,
+  "groundings": {
+   "MDG": 7,
+   "REU": 1,
+   "TZA": 2,
+   "SOM": 3,
+   "WA": 1,
+   "OTH": 3,
+   "JAV": 1,
+   "MOZ": 3,
+   "KEN": 2
+  },
+  "WA": 1,
+  "west": 13,
+  "north_absent": 4
+ },
+ "34-36S": {
+  "n_drifters": 61,
+  "groundings": {
+   "REU": 1,
+   "TZA": 1,
+   "MDG": 7,
+   "OTH": 3,
+   "JAV": 1,
+   "MOZ": 2,
+   "KEN": 1,
+   "SOM": 1
+  },
+  "WA": 0,
+  "west": 11,
+  "north_absent": 2
+ },
+ "32-34S": {
+  "n_drifters": 76,
+  "groundings": {
+   "TZA": 1,
+   "SOM": 2,
+   "OTH": 1,
+   "MDG": 8,
+   "MOZ": 2,
+   "KEN": 1
+  },
+  "WA": 0,
+  "west": 11,
+  "north_absent": 2
+ },
+ "30-32S": {
+  "n_drifters": 92,
+  "groundings": {
+   "MDG": 11,
+   "REU": 1,
+   "TZA": 3,
+   "OTH": 2,
+   "MUS": 3,
+   "SOM": 2,
+   "MOZ": 4
+  },
+  "WA": 0,
+  "west": 22,
+  "north_absent": 2
+ },
+ "28-30S": {
+  "n_drifters": 86,
+  "groundings": {
+   "MDG": 10,
+   "REU": 1,
+   "MUS": 2,
+   "SYC": 1,
+   "SOM": 2,
+   "OTH": 3,
+   "TZA": 3,
+   "MOZ": 1,
+   "WA": 1,
+   "ZAF": 1
+  },
+  "WA": 1,
+  "west": 18,
+  "north_absent": 2
+ },
+ "26-28S": {
+  "n_drifters": 85,
+  "groundings": {
+   "MDG": 11,
+   "OTH": 3,
+   "MUS": 3,
+   "SOM": 2,
+   "TZA": 3,
+   "KEN": 1,
+   "MOZ": 1
+  },
+  "WA": 0,
+  "west": 18,
+  "north_absent": 2
+ },
+ "24-26S": {
+  "n_drifters": 84,
+  "groundings": {
+   "OTH": 6,
+   "MUS": 2,
+   "SOM": 3,
+   "MDG": 6,
+   "KEN": 5,
+   "TZA": 4,
+   "MOZ": 1
+  },
+  "WA": 0,
+  "west": 13,
+  "north_absent": 3
+ },
+ "22-24S": {
+  "n_drifters": 48,
+  "groundings": {
+   "OTH": 2,
+   "SOM": 4,
+   "SYC": 1,
+   "KEN": 3,
+   "TZA": 1,
+   "MDG": 1,
+   "MUS": 1,
+   "MOZ": 1
+  },
+  "WA": 0,
+  "west": 4,
+  "north_absent": 4
+ },
+ "20-22S": {
+  "n_drifters": 44,
+  "groundings": {
+   "OTH": 1,
+   "SOM": 5,
+   "SYC": 1,
+   "KEN": 3,
+   "TZA": 4,
+   "MUS": 1,
+   "MOZ": 1
+  },
+  "WA": 0,
+  "west": 6,
+  "north_absent": 5
+ }
+}

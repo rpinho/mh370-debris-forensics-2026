@@ -1,0 +1,88 @@
+classification: {'media_rows': 49, 'media_find_derived': 29, 'media_independent': 20, 'media_borderline': 4, 'trip_rows': 15, 'trips_find_derived': 9, 'trips_independent': 6, 'trips_independent_on_frozen_coasts': 1}
+
+## ablation, chain = primary (21 finds, tau 180 d)
+| effort covariates | B best | LR95 B | max logL B - C (null p95) | N best | C best | D = B - N | C - N (residence) | B - C (effort) |
+|---|---|---|---|---|---|---|---|---|
+| full (shipped) | 20.5S | 30.5-20.5S | +7.97 (-1.45) pass | 36.5S | 29.5S | +16 | +7 | +9 |
+| all media, no trips | 27.5S | 33.5-20.5S | +5.27 (+0.45) pass | 36.5S | 29.5S | +9 | +7 | +2 |
+| trips only, no media | 21.5S | 27.5-20.5S | +0.31 (-7.93) fail | 36.5S | 29.5S | +15 | +7 | +8 |
+| non-find media only, no trips | 28.5S | 32.5-20.5S | -2.97 (+1.12) fail | 36.5S | 29.5S | +8 | +7 | +1 |
+| non-find media + non-find trips | 29.5S | 35.5-27.5S | -4.84 (-0.23) fail | 36.5S | 29.5S | +7 | +7 | +0 |
+| non-find media + non-find trips, borderline rows dropped | 28.5S | 33.5-25.5S | -2.59 (+0.91) fail | 36.5S | 29.5S | +8 | +7 | +1 |
+| awareness step only (2015-07-29) | 29.5S | 35.5-25.5S | -2.21 (+1.63) fail | 36.5S | 29.5S | +7 | +7 | +0 |
+| awareness step only, moved to 2016-02-01 | 21.5S | 27.5-20.5S | +7.96 (-2.71) pass | 36.5S | 29.5S | +15 | +7 | +8 |
+| full covariates, awareness step moved to 2016-02-01 | 20.5S | 29.5-20.5S | +9.39 (-1.79) pass | 36.5S | 29.5S | +16 | +7 | +9 |
+| find-derived media + find-derived trips only | 22.5S | 28.5-20.5S | +8.37 (-2.29) pass | 36.5S | 29.5S | +14 | +7 | +7 |
+
+## ablation, chain = wind1pct (21 finds, tau 180 d)
+| effort covariates | B best | LR95 B | max logL B - C (null p95) | N best | C best | D = B - N | C - N (residence) | B - C (effort) |
+|---|---|---|---|---|---|---|---|---|
+| full (shipped) | 37.5S | 39.5-31.5S | +8.13 (-0.04) pass | 39.5S | 39.5S | +2 | +0 | +2 |
+| all media, no trips | 37.5S | 39.5-32.5S | +3.47 (+1.12) pass | 39.5S | 39.5S | +2 | +0 | +2 |
+| trips only, no media | 38.5S | 39.5-32.5S | +1.29 (-4.80) fail | 39.5S | 39.5S | +1 | +0 | +1 |
+| non-find media only, no trips | 39.5S | 39.5-34.5S | -2.93 (+1.17) fail | 39.5S | 39.5S | +0 | +0 | +0 |
+| non-find media + non-find trips | 39.5S | 39.5-36.5S | -3.89 (-0.31) fail | 39.5S | 39.5S | +0 | +0 | +0 |
+| non-find media + non-find trips, borderline rows dropped | 39.5S | 39.5-34.5S | -2.88 (+1.05) fail | 39.5S | 39.5S | +0 | +0 | +0 |
+| awareness step only (2015-07-29) | 39.5S | 39.5-34.5S | -3.69 (+1.40) fail | 39.5S | 39.5S | +0 | +0 | +0 |
+| awareness step only, moved to 2016-02-01 | 32.5S | 38.5-28.5S | +6.14 (-3.05) pass | 39.5S | 39.5S | +7 | +0 | +7 |
+| full covariates, awareness step moved to 2016-02-01 | 36.5S | 39.5-31.5S | +9.18 (-0.53) pass | 39.5S | 39.5S | +3 | +0 | +3 |
+| find-derived media + find-derived trips only | 35.5S | 39.5-30.5S | +7.53 (-0.37) pass | 39.5S | 39.5S | +4 | +0 | +4 |
+
+## D04 onshore date (2015-12-23) vs find date (2016-03-22)
+primary find_date N C B -36.5 -29.5 -20.5 D 16.0 dBC 7.97 | onshore N C B -36.5 -28.5 -20.5 D 16.0 dBC 6.86 LR95 B [-30.5, -20.5] | boot D {'median': 12.0, 'ci90': [9.0, 18.0], 'ci95': [8.0, 18.0]} -> {'median': 12.0, 'ci90': [9.0, 18.0], 'ci95': [8.0, 18.0]}
+wind1pct find_date N C B -39.5 -39.5 -37.5 D 2.0 dBC 8.13 | onshore N C B -39.5 -39.5 -37.5 D 2.0 dBC 6.79 LR95 B [-39.5, -31.5] | boot D {'median': 2.0, 'ci90': [0.0, 7.0], 'ci95': [0.0, 7.0]} -> {'median': 3.0, 'ci90': [0.0, 7.0], 'ci95': [0.0, 7.0]}
+primary_non_find_media_trips find_date N C B -36.5 -29.5 -29.5 D 7.0 dBC -4.84 | onshore N C B -36.5 -28.5 -28.5 D 8.0 dBC -5.41 LR95 B [-34.5, -27.5] | boot D None -> None
+
+## decomposition over drifter-bootstrap seeds
+{
+ "primary": {
+  "n_seeds": 100,
+  "D": {
+   "median": 15.0,
+   "min": 8.0,
+   "max": 18.0,
+   "q05": 10.0,
+   "q95": 18.0
+  },
+  "residence_C_minus_N": {
+   "median": 8.0,
+   "min": 5.0,
+   "max": 11.0,
+   "q05": 6.0,
+   "q95": 10.0
+  },
+  "effort_B_minus_C": {
+   "median": 7.0,
+   "min": 1.0,
+   "max": 12.0,
+   "q05": 2.0,
+   "q95": 10.0
+  },
+  "frac_residence_share_ge_half": 0.77
+ },
+ "wind1pct": {
+  "n_seeds": 100,
+  "D": {
+   "median": 2.0,
+   "min": 0.0,
+   "max": 5.0,
+   "q05": 0.0,
+   "q95": 4.0
+  },
+  "residence_C_minus_N": {
+   "median": 0.0,
+   "min": 0.0,
+   "max": 3.0,
+   "q05": 0.0,
+   "q95": 2.0
+  },
+  "effort_B_minus_C": {
+   "median": 2.0,
+   "min": 0.0,
+   "max": 5.0,
+   "q05": 0.0,
+   "q95": 3.049999999999997
+  },
+  "frac_residence_share_ge_half": 0.43
+ }
+}

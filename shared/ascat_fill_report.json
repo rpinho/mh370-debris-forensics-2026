@@ -1,0 +1,41 @@
+{
+ "ocean_cells": 87561,
+ "months": {
+  "2014-04": {
+   "r_ascat_vs_ncep_before": {
+    "u": 0.6627591935246085,
+    "v": 0.2806690984243926
+   },
+   "replaced_whole_month": true,
+   "valid_before": 0.8614794257717477,
+   "filled_cells": 12129,
+   "valid_after": 1.0
+  },
+  "2014-05": {
+   "r_ascat_vs_ncep_before": {
+    "u": null,
+    "v": null
+   },
+   "replaced_whole_month": false,
+   "valid_before": 0.0,
+   "filled_cells": 87561,
+   "valid_after": 1.0
+  }
+ },
+ "cal_u": {
+  "offset": -0.20940418703007327,
+  "slope": 1.0773495568450386,
+  "r": 0.9856245079273159,
+  "rms_raw": 1.064811110496521,
+  "rms_cal": 0.97571758160461,
+  "n": 700488
+ },
+ "cal_v": {
+  "offset": 0.2929149820017973,
+  "slope": 0.9675092214702525,
+  "r": 0.9417801171346065,
+  "rms_raw": 0.9916532039642334,
+  "rms_cal": 0.9511452449101195,
+  "n": 700488
+ }
+}

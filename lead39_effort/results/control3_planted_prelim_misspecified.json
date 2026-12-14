@@ -1,0 +1,53 @@
+{
+ "truth_awareness_fast_decay_floor0.1": {
+  "B": {
+   "median_abs_err": 2.0,
+   "mean_bias_deg_northward": -2.195,
+   "coverage_LR95": 0.821
+  },
+  "C": {
+   "median_abs_err": 2.0,
+   "mean_bias_deg_northward": -1.36,
+   "coverage_LR95": 0.8
+  },
+  "N": {
+   "median_abs_err": 6.0,
+   "mean_bias_deg_northward": -6.2375,
+   "coverage_LR95": 0.166
+  }
+ },
+ "truth_tau60": {
+  "B": {
+   "median_abs_err": 3.0,
+   "mean_bias_deg_northward": 3.058,
+   "coverage_LR95": 0.6795
+  },
+  "C": {
+   "median_abs_err": 4.0,
+   "mean_bias_deg_northward": 3.745,
+   "coverage_LR95": 0.5685
+  },
+  "N": {
+   "median_abs_err": 3.0,
+   "mean_bias_deg_northward": -3.54,
+   "coverage_LR95": 0.4795
+  }
+ },
+ "truth_tau365": {
+  "B": {
+   "median_abs_err": 3.0,
+   "mean_bias_deg_northward": -3.3235,
+   "coverage_LR95": 0.679
+  },
+  "C": {
+   "median_abs_err": 3.0,
+   "mean_bias_deg_northward": -2.519,
+   "coverage_LR95": 0.6475
+  },
+  "N": {
+   "median_abs_err": 7.0,
+   "mean_bias_deg_northward": -6.937,
+   "coverage_LR95": 0.171
+  }
+ }
+}

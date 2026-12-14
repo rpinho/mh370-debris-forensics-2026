@@ -1,0 +1,8 @@
+half-B fraction reaching WIO coast <=900 d by planted lat: {'U': [0.769, 0.733, 0.859, 0.851, 0.847, 0.82, 0.788, 0.763, 0.735, 0.684, 0.68, 0.624, 0.593, 0.573, 0.56, 0.527, 0.489, 0.458, 0.441, 0.395, 0.355], 'D': [0.004, 0.004, 0.003, 0.003, 0.004, 0.002, 0.002, 0.001, 0.0, 0.001, 0.0, 0.001, 0.0, 0.001, 0.0, 0.0, 0.0, 0.001, 0.0, 0.0, 0.0]}
+.venv/lib/python3.12/site-packages/numpy/lib/_nanfunctions_impl.py:1215: RuntimeWarning: All-NaN slice encountered
+  return fnb._ureduce(a, func=_nanmedian, keepdims=keepdims,
+lead38_fads/src/controls.py:146: RuntimeWarning: Mean of empty slice
+  'bias_by_lat': np.nanmean(err, 1).tolist(),
+10 {"genU_infU": [2.0, 0.8459523809523809], "genD_infD": [7.5, 0.047619047619047616], "genU_infD": [10.0, 0.04776190476190476], "genD_infU": [8.0, 0.09380952380952381], "null_mixture_U": [43.488651733001575, 0.25], "null_mixture_D": [39.84712787607679, 0.524966261808367]}
+20 {"genU_infU": [2.0, 0.7177142857142857], "genD_infD": [7.5, 0.047619047619047616], "genU_infD": [10.0, 0.047619047619047616], "genD_infU": [8.0, 0.07066666666666667], "null_mixture_U": [71.58512040993625, 0.318], "null_mixture_D": [73.43127065223726, 0.629973474801061]}
+30 {"genU_infU": [2.0, 0.6302857142857143], "genD_infD": [7.5, 0.047619047619047616], "genU_infD": [10.0, 0.047619047619047616], "genD_infU": [8.0, 0.055857142857142855], "null_mixture_U": [95.8708172262417, 0.365], "null_mixture_D": [107.61053560459249, 0.6328437917222964]}

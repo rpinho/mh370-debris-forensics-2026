@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+lead38_fads/results/cache/
+lead38_fads/results_pre_windfix_20261214/cache/
+lead39_effort/cache/
+lead41_absence/results/tracks.npz
+lead41_absence/results/arrivals.npz
+data/ascat_wind_2014_2016.nc
+shared/data_raw/ncep/*.nc

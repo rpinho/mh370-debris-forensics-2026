@@ -1,0 +1,4 @@
+{"lat": "lat", "lon": "lon", "date": "find_date", "onshore_override": "earliest_known_onshore_date",
+ "status": "classification", "strict_values": ["confirmed", "almost_certain", "highly_likely"],
+ "all_values": ["confirmed", "almost_certain", "highly_likely", "likely", "unknown"],
+ "exclude_ids": ["X03", "X05", "X14", "X15"], "id": "item_id"}
