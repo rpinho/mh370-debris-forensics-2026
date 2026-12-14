@@ -1,5 +1,7 @@
 # MH370 debris forensics: search effort, absence and drift class
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25199433.svg)](https://doi.org/10.5281/zenodo.25199433)
+
 About 20 pieces of MH370 debris graded "likely" or better washed up in the western Indian Ocean between 2015 and 2017. Can their places and find dates tell us where on the 7th arc the aircraft went down? We tested three less usual angles, each pre-registered with its own controls:
 
 - **Lead 39, search effort:** most finds were made only after people started looking. Does correcting for that change the latitude?
