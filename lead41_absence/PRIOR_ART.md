@@ -70,3 +70,6 @@ mostly Indonesian); Ryan et al. 2021 (South Africa bottles); Tangaroa Blue / AMD
 - CSIRO Parts II-IV and Nesterov 2018 not read in full (download failures). Durgadoo et al. read from abstracts
   and press only. "I did not find" a formal absence-of-finds detection model in the MH370 literature; that is not
   evidence that none exists (e.g. in the Independent Group's blog literature, which I did not search).
+
+
+**Note added 2026-12-14 (release 1.1):** after release 1.0 a prior-art check read Durgadoo et al. in full text (OceanRep PDF) and Iannello 2017. Both made the discovery-delay point before us, in words; see the top-level REPORT.md, "Prior work, and where we disagree with it". The entries above are as written before that check.

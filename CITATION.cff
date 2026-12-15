@@ -10,7 +10,7 @@ abstract: >-
   dates as arrival dates biases the fit south; letting debris wait on the beach moves it north by +2 to +9 degrees
   depending on an assumed residence time, and a time-varying search-effort series adds more only when built from
   covariates dated by the finds themselves. The absence of finds elsewhere excludes no 2-degree bin between 20 and
-  40 S. No public dFAD tracks were found. Unrefereed by humans; checked by two blind AI referee rounds; not a search
+  40 S. No public dFAD tracks were found. Unrefereed by humans; checked by two blind AI referee rounds, and the 1.1 correction by two more; not a search
   recommendation. The analysis was carried out by AI agents (Claude) under pre-registered freeze and controls-first
   rules (METHODS_RULES.md).
 authors:
@@ -18,6 +18,7 @@ authors:
     given-names: Ricardo
     orcid: "https://orcid.org/0009-0006-2744-2599"
 license: [MIT, CC-BY-4.0]
+version: 1.1.0
 date-released: 2026-12-14
 keywords: [MH370, marine debris, drift, Global Drifter Program, Markov chain, search effort, pre-registration]
 doi: "10.5281/zenodo.25199432"

@@ -86,7 +86,7 @@ Official sources, saved in `data_raw/`:
 - **MOT summary:** MOT "Summary of Possible MH370 Debris Recovered", updated 30 Dec 2018. Items 1-32; the only official source for items 28-32.
 - **MOT examination reports:** "Debris Examination Reports", updated 30 Apr 2017. Sizes, weights, materials and part numbers for items 6-27.
 - **ATSB debris examination updates 1, 2, 3 and 5, and report 4:** Wayback copies, because atsb.gov.au refuses scripted clients.
-- **ATSB Aug 2017 search and debris update.**
+- **ATSB "MH370 – Search and debris examination update", 2 Nov 2016 (amended edition, 18 Aug 2017, per its page-change table).**
 - **ATSB "The Operational Search for MH370", 3 Oct 2017:**
   - debris chapter, pp. 103-112;
   - Australian beach searches;
@@ -138,3 +138,10 @@ Press and other sources are cited per row: Guardian, BBC, NBC/AP, Reuters, CNN, 
 - **Ruled-out items are incomplete.** Many WA/SA reports (Tangaroa Blue and the public) were assessed by the ATSB and never itemised publicly. Absence of a row means "not found by us", not "nothing found".
 - **Gibson trip dates are approximate.** His 2015 and 2017 trips are poorly dated in public sources.
 - **Media events.** The list is hand-curated, not a Google Trends series. No Trends data was fetched.
+
+## Reproducing amendment A7 (Metop-A wind check)
+
+1. `python shared/src/fill_ascat_metopa.py` builds `data/ascat_wind_2014_2016_metopa.nc` from the shipped filled file and `data/erdQAwindmday_2014_2016.nc`, and writes `shared/ascat_metopa_report.json` (Metop-A vs shipped wind for every month).
+2. Make a second data folder holding `gdp_tracks_io_2005_2024.npz` and the Metop-A file renamed to `ascat_wind_2014_2016_filled.nc` (the name the code reads: `ASCAT_NC` in `lead39_effort/src/common.py`, `ASCAT` in `lead38_fads/src/model.py`).
+3. In a fresh copy of the repository (lead 39 caches windage arrays, and both leads write into `results/`), run `MH370_DATA=<that folder> bash lead39_effort/run_all.sh` and `MH370_DATA=<that folder> SKIP_SEEDS=1 bash lead38_fads/run_all.sh`. For A7 we skipped lead 39's `null_world.py` and `drifter_world.py` (they were not rerun).
+4. Compare that copy's `results/` with the shipped `results_a7_metopa/` (lead 39: `main.log`, `posthoc.json`, `ablation.log`, `seeds/`; lead 38: `s1_timetable.json`, `s2_latitude.json`).

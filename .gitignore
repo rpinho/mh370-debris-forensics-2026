@@ -7,3 +7,4 @@ lead41_absence/results/tracks.npz
 lead41_absence/results/arrivals.npz
 data/ascat_wind_2014_2016.nc
 shared/data_raw/ncep/*.nc
+data/ascat_wind_2014_2016_metopa.nc

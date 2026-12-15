@@ -83,3 +83,22 @@ reported next to the frozen verdicts.
 - src/fit.py bootstrap: W @ v.T replaced by an einsum. numpy 2.0.2 with macOS Accelerate (the referee's setup, reproduced
   here in a scratch venv) emits divide/overflow/invalid RuntimeWarnings in that matmul although inputs and result are
   finite; values agree to 1e-13 and every argmax is the same. Not a bug in any number. Test added.
+
+## A7 (2026-12-14, post-outcome, after release 1.0): Metop-A wind sensitivity
+
+A prior-art check found that the All-Metop ASCAT gap runs from 3 April to 14 June 2014 in the daily product (15 June partial), so June 2014 is a composite of 15–30 June, and that the Metop-A-only monthly product is complete for April–June 2014. The rerun uses that product for April, May and June 2014 (`shared/src/fill_ascat_metopa.py`), with all code unchanged, as a sensitivity. The shipped NCEP fill (April and May only; June keeps the half-month All-Metop composite) stays the reported wind for continuity with release 1.0. That is the only reason: Metop-A is the better fill on data quality, and some +1% windage numbers below depend on the choice. The A3/A4 fill rule was itself a post-outcome repair, so no frozen rule decides it. Outputs: `results_a7_metopa/`.
+
+- Primary model and every model without windage: identical (main.log identical apart from the windage line, which is also identical).
+- Windage grid (B, C, N at 0.25%, 0.5%, 1%): every best bin unchanged; max log-likelihoods move by at most 0.54; one LR95 bound moves 1° (B at 0.5%: 39.5–27.5S → 38.5–27.5S).
+- Seed medians: every best latitude and D unchanged; median B − C 8.38 → 8.36 (+1% windage).
+- +1% windage, 100 drifter seeds: D = B − N is +2 (unchanged); D > 0 in 75/100 seeds (was 65/100), D ≥ 2 in 72/100 (was 57/100); south-of-32S claim holds in 0/100 (unchanged); B − C ≥ 3 in 100/100 (unchanged); N at the 39.5S edge in 100/100 (unchanged).
+- Ablation, +1% windage chain (`results_a7_metopa/ablation.log` vs `results/ablation.log`), every change:
+  - non-find media only, no trips: B best 39.5S → 37.5S, LR95 39.5–34.5S → 39.5–33.5S, D 0 → +2;
+  - trips only, no media: LR95 39.5–32.5S → 39.5–31.5S, B − C +1.29 → +1.32 (null p95 −4.80 → −5.39);
+  - awareness step only, moved to 2016-02-01: LR95 38.5–28.5S → 37.5–28.5S;
+  - D04 onshore date: B 37.5S → 36.5S, D +2 → +3, B − C 6.79 → 6.84, bootstrap D 95% interval 0 to +7 → 0 to +8;
+  - decomposition over seeds: effort part B − C (latitude) 95th percentile +3.05 → +4; share of seeds where residence is at least half of D 0.43 → 0.41;
+  - the find-independent rows (non-find media + non-find trips) stay D = 0 and fail; the range of D across covariate choices stays 0 to +7; B − C values otherwise move by ≤ 0.2;
+  - the null-p95 column moves by up to 1.0 (awareness step moved to 2016-02-01: −3.05 → −2.08), with no pass/fail flip.
+- Not rerun with Metop-A: `null_world.py` and `drifter_world.py`. Per-seed files and `seeds.log` are in `results_a7_metopa/`.
+- How to reproduce A7: `shared/README.md`, section "Reproducing amendment A7".

@@ -20,7 +20,7 @@ Checksum files:
 | `debris-examination-update-3_amended.pdf` | ATSB. https://www.atsb.gov.au/sites/default/files/media/5773387/debris-examination-update-3_amended.pdf (Wayback copy) |
 | `debris-examination-report-4.pdf` | ATSB. https://www.atsb.gov.au/sites/default/files/media/5771521/debris-examination-report-4.pdf (Wayback copy) |
 | `debris-examination-update-5_amended.pdf` | ATSB. https://www.atsb.gov.au/sites/default/files/media/5773388/debris-examination-update-5_amended.pdf (Wayback copy) |
-| `ae-2014-054_mh370-search-and-debris-update_aug2017.pdf` | ATSB, AE-2014-054 MH370 search and debris update, Aug 2017 (atsb.gov.au; exact URL not recorded at download) |
+| `ae-2014-054_mh370-search-and-debris-update_aug2017.pdf` | ATSB, AE-2014-054 "MH370 – Search and debris examination update", 2 Nov 2016, amended 18 Aug 2017 (we used the amended edition; its page-change table reads "Corrected erroneous page numbers. 18 Aug 2017", hence the `aug2017` in the file name). URL not recorded at download; a copy with this file name is listed at https://www.atsb.gov.au/sites/default/files/media/5773389/ae-2014-054_mh370-search-and-debris-update_aug2017.pdf (atsb.gov.au refuses scripted clients; a Wayback Machine copy exists). The page-change table also lists a 2 Dec 2016 correction to the Figure 11 caption |
 | `operational-search-for-mh370_final_3oct2017.pdf` | ATSB, The Operational Search for MH370, 3 Oct 2017. https://www.atsb.gov.au/sites/default/files/media/5773565/operational-search-for-mh370_final_3oct2017.pdf |
 
 Press and other sources for each debris row are in the `source_urls` column of `shared/debris_finds.csv`.

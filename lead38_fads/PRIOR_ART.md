@@ -73,3 +73,6 @@ occurring in the North" of the Indian South Subtropical Gyre province, whereas G
   fit in arXiv:1811.09315 Table 3 gives R ≈ 2662 nmi at 00:19:29 (2664.5 minus its +2.5 nmi deviation). Agreement ~0.1%.
 - Points (sea level): 20°S 104.48°E; 24°S 102.44°E; 28°S 99.77°E; 32°S 96.24°E; 36°S 91.39°E; 40°S 84.07°E.
   Aircraft-altitude (10 km) choice moves the arc by a few km; irrelevant at the 1° drift grid.
+
+
+**Note added 2026-12-14 (release 1.1):** after release 1.0 a prior-art check read Durgadoo et al. in full text (OceanRep PDF) and Iannello 2017. Both made the discovery-delay point before us, in words; see the top-level REPORT.md, "Prior work, and where we disagree with it". The entries above are as written before that check.

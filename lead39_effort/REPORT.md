@@ -19,7 +19,7 @@ Frozen design: FREEZE.md (sha256 in FREEZE.sha256). Changes: FREEZE_AMENDMENTS.m
 
 ## 2026-12-14 rerun: wind repair and seed spread (amendment A4, post-outcome)
 
-**Wind repair.** The ASCAT file behind the extra-windage variants had no wind in May 2014 and anomalous wind in April 2014 (r = 0.66/0.28 against reanalysis), the first two months after release. On the 1° grid, ocean coverage was 0.0 in May and 0.91 in April; every other month had 0.976. src/common.py now reads shared/ascat_wind_2014_2016_filled.nc, in which April and May 2014 come from calibrated NCEP/NCAR R1. A new test (test_wind_coverage_every_month) fails on the old file and passes on the new one. The primary model uses no wind, and its numbers are unchanged to the last digit: main.log and posthoc.json differ from results_pre_windfix_20261214/ only in the windage lines. The windage variants moved by at most 2°:
+**Wind repair.** The ASCAT file behind the extra-windage variants had no wind in May 2014 and anomalous wind in April 2014 (r = 0.66/0.28 against reanalysis), the first two months after release (see A7 below: the gap runs to mid-June, so June is also a half-month). On the 1° grid, ocean coverage was 0.0 in May and 0.91 in April; every other month had 0.976. src/common.py now reads shared/ascat_wind_2014_2016_filled.nc, in which April and May 2014 come from calibrated NCEP/NCAR R1. A new test (test_wind_coverage_every_month) fails on the old file and passes on the new one. The primary model uses no wind, and its numbers are unchanged to the last digit: main.log and posthoc.json differ from results_pre_windfix_20261214/ only in the windage lines. The windage variants moved by at most 2°:
 
 | windage variant (B, joint) | pre-fix best / LR95 / max logL | repaired best / LR95 / max logL |
 |---|---|---|
@@ -41,7 +41,7 @@ Frozen design: FREEZE.md (sha256 in FREEZE.sha256). Changes: FREEZE_AMENDMENTS.m
 | Primary: max logL B − C | 7.97 | 8.24 | 7.11–9.77 | ≥ 3 in 100% |
 | +1% wind: best N | 39.5S (edge) | 39.5S | 39.5S | at the edge in 100% |
 | +1% wind: best B | 37.5S | 37.5S | 34.5–39.5S | |
-| +1% wind: D = B−N | +2° | +2° | 0 to +5 [0, +4] | D > 0 in 65%, ≥ 2° in 57%; time-only D = 0 in 100% |
+| +1% wind: D = B−N | +2° | +2° | 0 to +5 [0, +4] | D > 0 in 65%, ≥ 2° in 57% (Metop-A wind, A7: 75%, 72%); time-only D = 0 in 100% |
 | +1% wind: southern edge of B | 39.5S | 39.5S | 39.5S | "south of ~32S disfavoured" in 0% |
 | +1% wind: max logL B − C | 8.13 | 8.38 | 7.75–9.37 | ≥ 3 in 100% |
 | Control (ii), frozen form: mean rank (< 0.4 passes) | 0.470 | 0.466 | 0.444–0.499 | passes in 0% |
@@ -104,7 +104,7 @@ What this shows. The method does produce a northward D with no effort at all: +5
 
 **Held-out drifters (finding 7).** The 89 control-(ii) drifters were turned into pseudo-finds with known starts: each real arrival was delayed by beach residence and thinned by an effort (find step drawn ∝ exp(−Δt/180 d) × E), the generative model B assumes, then fitted with its own leave-one-out chain and pooled by 4° band (200 draws). Reference: the same drifters with pseudo-finds drawn from the chain's own B (chain correct by construction). With the shipped effort, D is +7 to +8 in every band on real drifters, against +0 to +10 in the chain world. The mean over bands is +7.6 on drifters and +6.2 in the chain world, so the chain's mismatch with real drifters adds about +1.4° to D on average. Most of it is in the 36–40S band (37 drifters): D = +8 on drifters, 0 in the chain world, where N is censored at 39.5S. Both N and B place real drifters north of their true band there (N 36.5S, B 28.5S for a true 38.8S mean). With awareness-only effort: +5.6 against +4.8. So the chain's northward bias moves N and B by similar amounts in the 20–36S bands and largely cancels in D; it adds up to about +8° only where the truth is at the south edge. In no band does a real-drifter world with effort-thinned finds give D near +16 (largest 95th percentile +12).
 
-**D04 onshore date (finding 10).** Using D04's earliest known onshore date (2015-12-23) instead of its find date (2016-03-22): primary N 36.5S, C 29.5S → 28.5S, B 20.5S, D +16 unchanged (bootstrap D median +12, 90% +9 to +18, unchanged), B − C 7.97 → 6.86. With only find-independent covariates D +7 → +8, B − C −4.84 → −5.41. +1% windage: D +2 unchanged, B − C 8.13 → 6.79. The discovery date was used because the FREEZE says "Date = discovery date"; the onshore date changes no latitude by more than 1°.
+**D04 onshore date (finding 10).** Using D04's earliest known onshore date (2015-12-23) instead of its find date (2016-03-22): primary N 36.5S, C 29.5S → 28.5S, B 20.5S, D +16 unchanged (bootstrap D median +12, 90% +9 to +18, unchanged), B − C 7.97 → 6.86. With only find-independent covariates D +7 → +8, B − C −4.84 → −5.41. +1% windage: D +2 unchanged, B − C 8.13 → 6.79 (with Metop-A wind, A7: B 37.5S → 36.5S, D +3, B − C 6.84). The discovery date was used because the FREEZE says "Date = discovery date"; the onshore date changes no latitude by more than 1°.
 
 **Bootstrap warning (finding 12).** The "invalid value encountered in matmul" warnings come from numpy 2.0.x with macOS Accelerate. Reproduced with numpy 2.0.2 in a scratch venv on the same inputs: the matmul raises divide/overflow/invalid warnings, but inputs and result are finite and agree with an explicit sum to 1e-13, with identical argmax in all 1000 resamples. Not a bug in any number. fit.bootstrap now uses an einsum and asserts finiteness; test_bootstrap_matches_brute_force added. No reported number changed (fresh-copy rerun below).
 
@@ -115,3 +115,7 @@ What this shows. The method does produce a northward D with no effort at all: +5
 - Under +1% windage, which fits better, D is about +2 and the residence part is 0, with N censored at the grid edge.
 
 One sentence: in the primary drift model, modelling beach residence moves the inferred start about 7° north of the naive find-date reading, and find-derived effort covariates add another ~9° that the data cannot separate from "few finds before early 2016"; in the better-fitting +1% windage model the shift is about 2° and censored.
+
+## Metop-A wind check (amendment A7, 2026-12-14, after release 1.0)
+
+The All-Metop ASCAT gap runs from 3 April to 14 June 2014 (15 June partial), so June 2014 is a half-month composite (not disclosed in 1.0; the reported wind keeps it). Rerunning with Metop-A winds for April–June 2014: primary model identical; every windage-grid best bin unchanged; seed-median latitudes unchanged. Under +1% windage D stays +2 in the single run, but D > 0 in 75/100 seeds (was 65/100) and D ≥ 2 in 72/100 (was 57/100); two ablation rows move their best latitude (non-find media only 39.5 → 37.5S, D 0 → +2; D04 onshore date 37.5 → 36.5S, D +2 → +3), and four LR95 bounds move by 1°. Details in FREEZE_AMENDMENTS.md (A7) and `results_a7_metopa/`.

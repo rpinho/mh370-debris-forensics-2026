@@ -58,3 +58,12 @@ For the public release, FREEZE.md is shipped byte-identical, so its sha256 in FR
 (`agy_swarm_1213/mh370_drift_bayesian/data/gdp_tracks_io_2005_2024.npz`) names the folder on the analysis machine
 where the shared raw GDP file sat. In this release that same file (same sha256 `a1448fd6...`) is
 `data/gdp_tracks_io_2005_2024.npz`; the code reads it from there.
+
+## A7 (2026-12-14, post-outcome, after release 1.0): Metop-A wind sensitivity
+
+A prior-art check found that the All-Metop ASCAT gap runs from 3 April to 14 June 2014 in the daily product (15 June partial), so June 2014 is a composite of 15–30 June, and that the Metop-A-only monthly product is complete for April–June 2014. The rerun uses that product for April, May and June 2014 (`shared/src/fill_ascat_metopa.py`), with all code unchanged, as a sensitivity. The shipped NCEP fill (April and May only; June keeps the half-month All-Metop composite) stays the reported wind for continuity with release 1.0. That is the only reason: Metop-A is the better fill on data quality, and some +1% windage numbers below depend on the choice. The A3/A4 fill rule was itself a post-outcome repair, so no frozen rule decides it. Outputs: `results_a7_metopa/`.
+
+- Classes D and U, all mixtures and all controls: identical.
+- U+1% and U+2%: every best latitude (window and cumulative, strict and all-finds sets) unchanged. R changes by at most 1.3 log-likelihood (strict U+1% 61.14 → 61.10; U+2% 68.94 → 69.59). U+2% strict support 36–37S → 35–37S; all-finds cumulative support 31–35S → 31–34S.
+- Réunion ≤508 d peak probability: U+1% 0.090 → 0.090 (0.0903 → 0.0896, 31S); U+2% 0.111 unchanged (33S). No verdict changes. Seeds were not rerun for lead 38. The run log is `results_a7_metopa/a7_run.log`.
+- How to reproduce A7: `shared/README.md`, section "Reproducing amendment A7".

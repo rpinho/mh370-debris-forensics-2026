@@ -42,3 +42,6 @@ and the ATSB 2017 report were not read. A detection-effort correction may exist 
 
 Sources: arxiv.org/abs/1903.06165; atsb.gov.au/sites/default/files/2024-02/mh370_ocean_driftv29.pdf;
 ecos.csiro.au/mh370/; aoml.noaa.gov/phod/docs/MH370_Trinanes_etal.pdf; os.copernicus.org/articles/14/387/2018/.
+
+
+**Note added 2026-12-14 (release 1.1):** after release 1.0 a prior-art check read Durgadoo et al. in full text (OceanRep PDF) and Iannello 2017. Both made the discovery-delay point before us, in words; see the top-level REPORT.md, "Prior work, and where we disagree with it". The entries above are as written before that check.

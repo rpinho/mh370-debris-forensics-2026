@@ -1,0 +1,215 @@
+{
+ "source": "erdQAwindmday (Wind, Metop-A ASCAT, 0.25 deg, monthly)",
+ "months": {
+  "2014-03": {
+   "qa_ocean_coverage": 0.9942325921357682,
+   "r_u_vs_shipped": 0.9957820529457975,
+   "r_v_vs_shipped": 0.9795616836206631,
+   "rms_vs_shipped": 0.6916955709457397
+  },
+  "2014-04": {
+   "qa_ocean_coverage": 0.9939927593334932,
+   "r_u_vs_shipped": 0.9836433417499771,
+   "r_v_vs_shipped": 0.8961663929905304,
+   "rms_vs_shipped": 1.3325568437576294,
+   "replaced_cells": 87035,
+   "ocean_cells_not_replaced": 526
+  },
+  "2014-05": {
+   "qa_ocean_coverage": 0.9943924806706183,
+   "r_u_vs_shipped": 0.9807134671903486,
+   "r_v_vs_shipped": 0.9084570121376085,
+   "rms_vs_shipped": 1.3689987659454346,
+   "replaced_cells": 87070,
+   "ocean_cells_not_replaced": 491
+  },
+  "2014-06": {
+   "qa_ocean_coverage": 0.9998629526844143,
+   "r_u_vs_shipped": 0.983980822612708,
+   "r_v_vs_shipped": 0.9341539564097352,
+   "rms_vs_shipped": 1.6711921691894531,
+   "replaced_cells": 87649,
+   "ocean_cells_not_replaced": 12
+  },
+  "2014-07": {
+   "qa_ocean_coverage": 0.9999885793903679,
+   "r_u_vs_shipped": 0.9978453902373231,
+   "r_v_vs_shipped": 0.9843565764434157,
+   "rms_vs_shipped": 0.6729006171226501
+  },
+  "2014-08": {
+   "qa_ocean_coverage": 0.9999657381711036,
+   "r_u_vs_shipped": 0.9970607900990976,
+   "r_v_vs_shipped": 0.9854915763167279,
+   "rms_vs_shipped": 0.6730617880821228
+  },
+  "2014-09": {
+   "qa_ocean_coverage": 0.9999771587807357,
+   "r_u_vs_shipped": 0.9968857293037762,
+   "r_v_vs_shipped": 0.97990012118197,
+   "rms_vs_shipped": 0.720135509967804
+  },
+  "2014-10": {
+   "qa_ocean_coverage": 0.9999086351229428,
+   "r_u_vs_shipped": 0.9961438901983868,
+   "r_v_vs_shipped": 0.9742868530882438,
+   "rms_vs_shipped": 0.7584843039512634
+  },
+  "2014-11": {
+   "qa_ocean_coverage": 0.9999086351229428,
+   "r_u_vs_shipped": 0.996785316676756,
+   "r_v_vs_shipped": 0.9795920748329804,
+   "rms_vs_shipped": 0.6531937718391418
+  },
+  "2014-12": {
+   "qa_ocean_coverage": 0.9999657381711036,
+   "r_u_vs_shipped": 0.9971114261474713,
+   "r_v_vs_shipped": 0.9872695159460404,
+   "rms_vs_shipped": 0.6164864301681519
+  },
+  "2015-01": {
+   "qa_ocean_coverage": 0.9999885793903679,
+   "r_u_vs_shipped": 0.9970154397541325,
+   "r_v_vs_shipped": 0.9898577481487282,
+   "rms_vs_shipped": 0.5723826885223389
+  },
+  "2015-02": {
+   "qa_ocean_coverage": 1.0,
+   "r_u_vs_shipped": 0.9958015301921034,
+   "r_v_vs_shipped": 0.9846325785731572,
+   "rms_vs_shipped": 0.6454315781593323
+  },
+  "2015-03": {
+   "qa_ocean_coverage": 0.9999657381711036,
+   "r_u_vs_shipped": 0.9963126331120927,
+   "r_v_vs_shipped": 0.9777789202794144,
+   "rms_vs_shipped": 0.6280266046524048
+  },
+  "2015-04": {
+   "qa_ocean_coverage": 0.9999657381711036,
+   "r_u_vs_shipped": 0.9956830412841753,
+   "r_v_vs_shipped": 0.9778259398227783,
+   "rms_vs_shipped": 0.6498807668685913
+  },
+  "2015-05": {
+   "qa_ocean_coverage": 0.9999885793903679,
+   "r_u_vs_shipped": 0.9967130450435463,
+   "r_v_vs_shipped": 0.9794857424311729,
+   "rms_vs_shipped": 0.6799852252006531
+  },
+  "2015-06": {
+   "qa_ocean_coverage": 0.9999657381711036,
+   "r_u_vs_shipped": 0.9963791615250795,
+   "r_v_vs_shipped": 0.9841606715604757,
+   "rms_vs_shipped": 0.6788206696510315
+  },
+  "2015-07": {
+   "qa_ocean_coverage": 0.9999885793903679,
+   "r_u_vs_shipped": 0.9975085525786959,
+   "r_v_vs_shipped": 0.984636514956586,
+   "rms_vs_shipped": 0.6195096969604492
+  },
+  "2015-08": {
+   "qa_ocean_coverage": 0.9999428969518392,
+   "r_u_vs_shipped": 0.9976008066900104,
+   "r_v_vs_shipped": 0.9858411843526314,
+   "rms_vs_shipped": 0.6335862874984741
+  },
+  "2015-09": {
+   "qa_ocean_coverage": 0.9999771587807357,
+   "r_u_vs_shipped": 0.9967716852594454,
+   "r_v_vs_shipped": 0.9816856717520059,
+   "rms_vs_shipped": 0.7152928113937378
+  },
+  "2015-10": {
+   "qa_ocean_coverage": 0.9998972145133107,
+   "r_u_vs_shipped": 0.9973618275768108,
+   "r_v_vs_shipped": 0.9823566033289914,
+   "rms_vs_shipped": 0.6285678148269653
+  },
+  "2015-11": {
+   "qa_ocean_coverage": 0.9999314763422071,
+   "r_u_vs_shipped": 0.9965595216182574,
+   "r_v_vs_shipped": 0.9782415181602714,
+   "rms_vs_shipped": 0.6483422517776489
+  },
+  "2015-12": {
+   "qa_ocean_coverage": 0.9999543175614715,
+   "r_u_vs_shipped": 0.9966846840972591,
+   "r_v_vs_shipped": 0.9866627740321219,
+   "rms_vs_shipped": 0.5890185832977295
+  },
+  "2016-01": {
+   "qa_ocean_coverage": 0.9999428969518392,
+   "r_u_vs_shipped": 0.9970767045693234,
+   "r_v_vs_shipped": 0.9895193445008766,
+   "rms_vs_shipped": 0.5744717717170715
+  },
+  "2016-02": {
+   "qa_ocean_coverage": 0.9999657381711036,
+   "r_u_vs_shipped": 0.9961672915239568,
+   "r_v_vs_shipped": 0.9849968886699826,
+   "rms_vs_shipped": 0.6398289799690247
+  },
+  "2016-03": {
+   "qa_ocean_coverage": 0.9999314763422071,
+   "r_u_vs_shipped": 0.9968354474794477,
+   "r_v_vs_shipped": 0.9829040436607104,
+   "rms_vs_shipped": 0.5858895182609558
+  },
+  "2016-04": {
+   "qa_ocean_coverage": 0.9999543175614715,
+   "r_u_vs_shipped": 0.9965072302088084,
+   "r_v_vs_shipped": 0.9779055346807516,
+   "rms_vs_shipped": 0.631460428237915
+  },
+  "2016-05": {
+   "qa_ocean_coverage": 0.9999314763422071,
+   "r_u_vs_shipped": 0.9969180028401633,
+   "r_v_vs_shipped": 0.9786339369703551,
+   "rms_vs_shipped": 0.6997731924057007
+  },
+  "2016-06": {
+   "qa_ocean_coverage": 0.999920055732575,
+   "r_u_vs_shipped": 0.9976752919022045,
+   "r_v_vs_shipped": 0.9871484333092299,
+   "rms_vs_shipped": 0.6453291177749634
+  },
+  "2016-07": {
+   "qa_ocean_coverage": 0.9999314763422071,
+   "r_u_vs_shipped": 0.9977251032163224,
+   "r_v_vs_shipped": 0.9844660132772255,
+   "rms_vs_shipped": 0.6305233836174011
+  },
+  "2016-08": {
+   "qa_ocean_coverage": 0.9999657381711036,
+   "r_u_vs_shipped": 0.9975894552822263,
+   "r_v_vs_shipped": 0.9859559393130641,
+   "rms_vs_shipped": 0.6529797911643982
+  },
+  "2016-09": {
+   "qa_ocean_coverage": 0.9999314763422071,
+   "r_u_vs_shipped": 0.9982228289211246,
+   "r_v_vs_shipped": 0.9884498851282619,
+   "rms_vs_shipped": 0.6068726778030396
+  },
+  "2016-10": {
+   "qa_ocean_coverage": 0.999920055732575,
+   "r_u_vs_shipped": 0.9972178789080097,
+   "r_v_vs_shipped": 0.9788915729002067,
+   "rms_vs_shipped": 0.6405965685844421
+  },
+  "2016-11": {
+   "qa_ocean_coverage": 0.9998857939036786,
+   "r_u_vs_shipped": 0.997439582742384,
+   "r_v_vs_shipped": 0.9856498735109187,
+   "rms_vs_shipped": 0.627750813961029
+  },
+  "2016-12": {
+   "qa_ocean_coverage": 0.9999657381711036,
+   "r_u_vs_shipped": 0.9976161063434748,
+   "r_v_vs_shipped": 0.9899306810585782,
+   "rms_vs_shipped": 0.5483224987983704
+  }
+ }
+}

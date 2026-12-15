@@ -85,3 +85,7 @@ Only U+1%/U+2% read the wind; D, U and all controls are identical. No verdict an
 
 ## Referee R1 response (2026-12-14)
 Finding 5 (class D is survivor-conditioned): agreed. The verdict now says the D chain never loses its drogue, reports the direct-trajectory counts (37 of 59 drogued starters reached a WIO coast, 36 of them after drogue loss), and states that the dFAD conclusion is about tail retention, not latitude. No number changed.
+
+## Metop-A wind check (amendment A7, 2026-12-14, after release 1.0)
+
+The All-Metop ASCAT gap runs from 3 April to 14 June 2014 (15 June partial), so June 2014 is a half-month composite (not disclosed in 1.0; the reported wind keeps it). Rerunning U+1% and U+2% with Metop-A winds for April–June 2014 changes no best latitude and no verdict; R moves by at most 1.3 log-likelihood. Details in FREEZE_AMENDMENTS.md (A7) and `results_a7_metopa/`.
