@@ -1,6 +1,6 @@
 # What the MH370 debris finds can and cannot say about the start latitude: three blind tests
 
-Lane report, 2026-12-14. Three independent analyses (leads 38, 39 and 41), each with its own pre-registered FREEZE.md, controls, and post-outcome changes listed as amendments. A blind referee's first round (REVISE, one FATAL finding) is answered in `referee/RESPONSE_R1.md`. Per-lead detail is in `lead38_fads/REPORT.md`, `lead39_effort/REPORT.md` and `lead41_absence/REPORT.md`. The shared debris table and how it was built are in `shared/README.md`.
+Lane report, 2026-12-14. Three independent analyses (leads 38, 39 and 41), each with its own pre-registered FREEZE.md, controls, and post-outcome changes listed as amendments. Four blind referee rounds are in `referee/`, each with our response: rounds 1 (REVISE, one FATAL finding) and 2 (ACCEPT_WITH_EDITS) for version 1.0, rounds 3 (REVISE, minor) and 4 (ACCEPT_WITH_EDITS) for the 1.1 correction. Per-lead detail is in `lead38_fads/REPORT.md`, `lead39_effort/REPORT.md` and `lead41_absence/REPORT.md`. The shared debris table and how it was built are in `shared/README.md`.
 
 This is unrefereed candidate work by AI agents, not a search recommendation. Nothing here names a location for the aircraft.
 

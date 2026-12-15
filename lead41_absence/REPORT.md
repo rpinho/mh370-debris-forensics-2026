@@ -171,7 +171,7 @@ neither. This does not refute CSIRO. It bounds how much of their argument the ab
 ## What the test could and could not see
 
 - Could: latitude dependence of climatological arrival on 18 coast regions, with sampling uncertainty
-  (bootstrap), transport validated on real drifter groundings, and detection uncertainty marginalised.
+  (bootstrap), transport not rejected on real drifter groundings, and detection uncertainty marginalised.
 - Could not (A6 power): at n = 21, tell apart any two bins from an all-western find set; with that pattern the
   outcome is the same whatever the truth, and the 1:4 against 38-40°S is set by the WA detection prior.
 - Could not: the 2014 eddy field, flaperon-like windage, item clustering (6 Madagascar finds come from 2

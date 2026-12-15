@@ -1,3 +1,4 @@
+10.5281/zenodo.25250325 (version 1.2.0)
 10.5281/zenodo.25238858 (version 1.1.0)
 10.5281/zenodo.25199433 (version 1.0.0, GitHub commit d0e8978)
 Concept DOI (all versions): 10.5281/zenodo.25199432
